@@ -150,6 +150,12 @@ También puedes revisar la cadena de confianza con [DNSViz](https://dnsviz.net).
 - Configuración completa en todos los planes; parcial (CNAME) en Business y Enterprise; transferencias de zona y configuraciones de subdominio en Enterprise.
 - Los comentarios en registros están en todos los planes (100 caracteres en Free, 500 en los de pago). Las etiquetas de registro, a partir de Pro.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-remove-foundation-dns-boolean/): la API de DNS deja de aceptar el booleano `foundation_dns`: usa `nameservers.type: "cloudflare.advanced"`.
+
 ## Documentación oficial
 
 - [Visión general del DNS](https://developers.cloudflare.com/dns/)
@@ -161,7 +167,7 @@ También puedes revisar la cadena de confianza con [DNSViz](https://dnsviz.net).
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** SSL/TLS, certificados de edge, Origin CA y modos de cifrado.
+**Siguiente en la serie:** [SSL/TLS, certificados de edge, Origin CA y modos de cifrado](/blog/cloudflare-ssl-tls-guia).
 
 ## También te puede interesar
 

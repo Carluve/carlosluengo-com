@@ -196,6 +196,15 @@ Si `traceroute` solo devuelve asteriscos, revisa que el túnel del router no her
 - **Advanced** (de pago): listas, país, ASN, capturas de paquetes, validación de protocolo, filtrado con Gateway e IDS.
 - Cloudflare no publica precios: van por contrato.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-cve-2026-98432-managed-rule/): Network Firewall: regla gestionada, desactivada por defecto, para la vulnerabilidad de TCP en Linux CVE-2026-98432.
+- [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-appliance-ha-secondary-gateway/): Cloudflare One Appliance: cada equipo de un par de alta disponibilidad puede tener su propia puerta de enlace WAN.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-dnat-translations/): traducciones DNAT en la LAN de Cloudflare One Appliance, en beta, para llegar a redes remotas con rangos solapados.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-qos-provisioned-bandwidth/): el tráfico priorizado funciona en circuitos WAN más lentos que el puerto del appliance.
+
 ## Documentación oficial
 
 - [Cloudflare WAN](https://developers.cloudflare.com/cloudflare-wan/) y [primeros pasos](https://developers.cloudflare.com/cloudflare-wan/get-started/)
@@ -208,7 +217,7 @@ Si `traceroute` solo devuelve asteriscos, revisa que el túnel del router no her
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Workers AI: modelos en las GPU de Cloudflare.
+**Siguiente en la serie:** [Workers AI: modelos en las GPU de Cloudflare](/blog/cloudflare-workers-ai-guia).
 
 ## También te puede interesar
 

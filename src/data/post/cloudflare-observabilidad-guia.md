@@ -286,6 +286,12 @@ En Free, al agotar el día se deja de ingerir hasta las 00:00 UTC. En Enterprise
 
 **Workers Logpush**: solo Paid, 10 millones de peticiones al mes y 0,05 $ por millón más. `logs` y `exceptions` comparten 16.384 caracteres por evento.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-previews-profiling/): perfiles de CPU y memoria en las previsualizaciones: ves lo que cuesta un pull request antes de fusionarlo.
+
 ## Documentación oficial
 
 - [Observabilidad de Workers](https://developers.cloudflare.com/workers/observability/) y [Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/)
@@ -299,7 +305,7 @@ En Free, al agotar el día se deja de ingerir hasta las 00:00 UTC. En Enterprise
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** sitios estáticos en Workers, con static assets.
+**Siguiente en la serie:** [sitios estáticos en Workers, con static assets](/blog/cloudflare-static-assets-guia).
 
 ## También te puede interesar
 

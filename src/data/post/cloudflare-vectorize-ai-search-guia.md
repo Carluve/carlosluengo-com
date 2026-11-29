@@ -275,6 +275,16 @@ En Paid, el exceso cuesta **0,01 $ por millón de dimensiones consultadas** y **
 - Con R2 pagas tu bucket y, aparte, el Markdown que guarda AI Search.
 - En Workers Free, el rastreo de webs está limitado a **500 páginas al día**. Otros límites: 100.000 ficheros por instancia en Free y 1 millón en Paid (500.000 con búsqueda híbrida), PDF de hasta 10 MiB con OCR y 4 MiB sin él.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-d1-data-source/): AI Search indexa filas de D1 como fuente de datos, en beta.
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-embeddinggemma-2-workers-ai/): EmbeddingGemma 2 (`@cf/google/embeddinggemma-2`): embeddings multimodales de 768 dimensiones, contexto de 8.192 tokens y más de 100 idiomas.
+- [13-nov](https://developers.cloudflare.com/changelog/post/2026-11-13-terraform-namespaces/): AI Search se gestiona con Terraform en cualquier namespace (proveedor 5.29.0).
+- [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-file-summaries/): AI Search puede generar resúmenes, temas y palabras clave de cada documento al indexarlo.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/): Search for Agents: un interruptor crea una instancia de AI Search para tu zona y publica un punto de búsqueda para agentes en `/.well-known/search`; disponible para todos los clientes, Free incluido con límites.
+
 ## Documentación oficial
 
 - [Vectorize: visión general](https://developers.cloudflare.com/vectorize/) y [primeros pasos con Workers AI](https://developers.cloudflare.com/vectorize/get-started/embeddings/)
@@ -288,7 +298,7 @@ En Paid, el exceso cuesta **0,01 $ por millón de dimensiones consultadas** y **
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Agents SDK: agentes con estado.
+**Siguiente en la serie:** [Agents SDK: agentes con estado](/blog/cloudflare-agents-sdk-guia).
 
 ## También te puede interesar
 

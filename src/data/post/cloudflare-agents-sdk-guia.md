@@ -326,6 +326,17 @@ Un agente se factura como un Durable Object, más el Worker que enruta. El model
 - **Por agente**: 1 GB de estado y 30 segundos de CPU, renovados con cada petición, mensaje o tarea programada. Esperar a un LLM no tiene límite.
 - **Tareas programadas**: payload JSON; cron con precisión de minuto. Un callback que falla se reintenta; por defecto, hasta 3 intentos. Las tareas con retraso o fecha no son idempotentes: cada llamada añade otra tarea salvo que pases `{ idempotent: true }`.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-pi-harness-pi-1-5/): el Agents SDK v0.33.0 pasa a Pi 1.5, con muchas menos escrituras al almacenamiento durante el streaming.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-codex-harness/): ejemplo experimental del Agents SDK que ejecuta el bucle del agente Codex en un Durable Object.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-exo-on-cloudflare/): los agentes de Exo corren en Cloudflare, con Durable Objects y Sandboxes.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-nanocode-on-workers/): el arnés de agentes Nanocode corre en Durable Objects, con historial persistente.
+- [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-pi-harness-pi-1-6/): el Agents SDK v0.34.0 pasa a Pi 1.6: una herramienta puede esperar a una persona o a un plazo sin mantener despierto el Durable Object.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-activate-pay-as-you-go-cli-mcp/): Workers Paid, R2 y Zero Trust se pueden contratar desde `cf` o desde los servidores MCP de Cloudflare; los clientes MCP que lo admiten muestran el precio y piden permiso antes.
+
 ## Documentación oficial
 
 - [Agents: visión general](https://developers.cloudflare.com/agents/) y [la clase Agent](https://developers.cloudflare.com/agents/agent-class/)
@@ -337,7 +348,7 @@ Un agente se factura como un Durable Object, más el Worker que enruta. El model
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Basin: Pipelines, Catalog y SQL.
+**Siguiente en la serie:** [Basin: Pipelines, Catalog y SQL](/blog/cloudflare-basin-guia).
 
 ## También te puede interesar
 

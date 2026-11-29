@@ -209,6 +209,13 @@ En Email Security, **Settings › Domains** muestra el estado de cada dominio. E
 - **SPF**: máximo 10 consultas DNS por comprobación (RFC 7208).
 - **Investigación**: desde el panel, exportación a CSV de hasta 500 mensajes y acciones masivas de hasta 1.000. Para más, usa la API.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [5-nov](https://developers.cloudflare.com/changelog/post/2026-11-05-expiring-policies/): las políticas de Email security pueden caducar en una fecha, en todos los planes.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-improved-investigation-search/): Email security unifica la búsqueda de investigaciones, con filtros y autocompletado, y guarda las cinco últimas búsquedas.
+
 ## Documentación oficial
 
 - [DMARC Management](https://developers.cloudflare.com/dmarc-management/), [activarlo](https://developers.cloudflare.com/dmarc-management/enable/), [registros de seguridad](https://developers.cloudflare.com/dmarc-management/security-records/), [estadísticas](https://developers.cloudflare.com/dmarc-management/statistics/) y [límite de consultas SPF](https://developers.cloudflare.com/dmarc-management/dns-lookup-limits/)
@@ -223,7 +230,7 @@ En Email Security, **Settings › Domains** muestra el estado de cada dominio. E
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Cloudflare WAN y Network Firewall.
+**Siguiente en la serie:** [Cloudflare WAN y Network Firewall](/blog/cloudflare-wan-guia).
 
 ## También te puede interesar
 

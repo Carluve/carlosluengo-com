@@ -289,6 +289,12 @@ Si `cloudflared` corre en Docker, `localhost` es el propio contenedor, no tu má
 - Si necesitas más de 1.000 túneles (uno por cliente o por dispositivo), **Tunnels for Platforms** cuesta 4,50 $ por túnel adicional y mes. Se compra en la tarjeta **Usage** de **Networking › Tunnels**. Cuentan todos los túneles, también los inactivos: borra los que no uses.
 - Si usas Access o la red privada, cada persona que entra ocupa una **plaza de Zero Trust**: el plan Free cubre hasta 50 usuarios ([parte 10](/blog/cloudflare-access-guia)).
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-cloudflared-matrix-path-parameters/): Tunnel 2026.11.0 normaliza también los parámetros de ruta con punto y coma antes de aplicar las reglas.
+
 ## Documentación oficial
 
 - [Cloudflare Tunnel: visión general](https://developers.cloudflare.com/tunnel/) y [primeros pasos](https://developers.cloudflare.com/tunnel/get-started/)
@@ -306,7 +312,7 @@ Si `cloudflared` corre en Docker, `localhost` es el propio contenedor, no tu má
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Gateway: filtrado DNS y HTTP para tu equipo.
+**Siguiente en la serie:** [Gateway: filtrado DNS y HTTP para tu equipo](/blog/cloudflare-gateway-guia).
 
 ## También te puede interesar
 

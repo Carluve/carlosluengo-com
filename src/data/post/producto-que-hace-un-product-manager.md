@@ -225,7 +225,7 @@ Esto nos cuesta [impacto en usuarios y en negocio].
 
 Última revisión: 23 de noviembre de 2026.
 
-Siguiente en la serie: Claridad extrema: escribir para que nadie tenga que adivinar (próximamente).
+Siguiente en la serie: [Claridad extrema: escribir para que nadie tenga que adivinar](/blog/producto-claridad-extrema).
 
 ## También te puede interesar
 

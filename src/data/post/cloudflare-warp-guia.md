@@ -309,7 +309,7 @@ Para diagnosticar, `warp-diag` reúne registros y configuración en un fichero q
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Workers: de hola mundo a producción.
+**Siguiente en la serie:** [Workers: de hola mundo a producción](/blog/cloudflare-workers-guia).
 
 ## También te puede interesar
 

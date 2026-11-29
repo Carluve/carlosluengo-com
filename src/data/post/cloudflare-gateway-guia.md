@@ -250,6 +250,14 @@ Solo Enterprise:
 
 **Logpush**, para enviar los registros a tu SIEM, está en todos los planes, pero la mayoría de los conjuntos de datos de Zero Trust exigen un plan de pago.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-fast-flux-detection-ueba/): la analítica de comportamiento (UEBA) detecta fast flux, una técnica de DNS que cambia muy rápido las IP de un dominio.
+- [16-nov](https://developers.cloudflare.com/changelog/post/2026-11-16-periodic-beaconing-traffic-ueba/): detección de beaconing periódico en la analítica de comportamiento (UEBA): marca al usuario tras más de 30 contactos regulares al mismo destino en seis horas; solo Enterprise y desactivado por defecto.
+- [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-risk-score-timeline-view/): la puntuación de riesgo de usuario agrupa los eventos en una línea temporal.
+
 ## Documentación oficial
 
 - [Gateway: visión general](https://developers.cloudflare.com/cloudflare-one/traffic-controls/) y [primeros pasos](https://developers.cloudflare.com/cloudflare-one/traffic-controls/get-started/)
@@ -268,7 +276,7 @@ Solo Enterprise:
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** WARP y postura del dispositivo, con el cliente Cloudflare One.
+**Siguiente en la serie:** [WARP y postura del dispositivo, con el cliente Cloudflare One](/blog/cloudflare-warp-guia).
 
 ## También te puede interesar
 

@@ -249,7 +249,7 @@ En una SPA con **Single Page Application support** activo, cada cambio de ruta d
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Fin de la serie: resumen y por dónde seguir.
+**Fin de la serie.** Tienes las 50 partes, ordenadas por bloques, en la [página de la Serie Cloudflare](/serie-cloudflare).
 
 ## También te puede interesar
 

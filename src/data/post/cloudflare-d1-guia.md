@@ -298,6 +298,13 @@ En el panel, la pestaña **Metrics** de la base muestra consultas, filas leídas
 - Se factura por **fila**, no por tamaño. Un índice reduce las filas leídas, pero cada escritura en una columna indexada suma una fila escrita.
 - Límites iguales en todos los planes: 100 parámetros por consulta, 100 columnas por tabla, 2 MB por fila o valor, 100 KB por sentencia, 30 segundos por consulta y, desde el 4 de noviembre de 2026, **50 MB por resultado**. Pide solo las columnas que necesitas y pagina con `LIMIT`.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-d1-data-source/): AI Search indexa filas de D1 como fuente de datos, en beta.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-d1-index-recommendations/): D1 Insights propone índices: cada recomendación trae su `CREATE INDEX`, las consultas que acelera y sus métricas.
+
 ## Documentación oficial
 
 - [D1: visión general](https://developers.cloudflare.com/d1/) y [primeros pasos](https://developers.cloudflare.com/d1/get-started/)
@@ -312,7 +319,7 @@ En el panel, la pestaña **Metrics** de la base muestra consultas, filas leídas
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Durable Objects: estado y coordinación.
+**Siguiente en la serie:** [Durable Objects: estado y coordinación](/blog/cloudflare-durable-objects-guia).
 
 ## También te puede interesar
 

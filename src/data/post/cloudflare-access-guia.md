@@ -289,6 +289,15 @@ Límites por cuenta, iguales en todos los planes:
 | Proveedores de identidad | 50 |
 | Service tokens | 50 |
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-service-token-tags/): los service tokens de Access admiten hasta cinco etiquetas, utilizables en las políticas.
+- [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-access-passkeys/): Access admite passkeys como método de inicio de sesión en las aplicaciones protegidas y el App Launcher.
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-leaked-service-token-recovery/): si un service token de Access aparece en un repo público, GitHub lo detecta, Access lo desactiva y avisa a los administradores.
+- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-saml-idp-certificate-discovery/): Access descarga los certificados de firma desde los metadatos del proveedor SAML, sin subirlos a mano.
+
 ## Documentación oficial
 
 - [Publicar una aplicación self-hosted](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/)
@@ -304,7 +313,7 @@ Límites por cuenta, iguales en todos los planes:
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Tunnel: publicar sin abrir puertos, ni en tu router ni en tu servidor.
+**Siguiente en la serie:** [Tunnel: publicar sin abrir puertos, ni en tu router ni en tu servidor](/blog/cloudflare-tunnel-guia).
 
 ## También te puede interesar
 

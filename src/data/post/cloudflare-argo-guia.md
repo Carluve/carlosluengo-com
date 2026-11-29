@@ -195,7 +195,7 @@ Compara medianas, no una sola petición. El TTFB incluye lo que tarda tu servido
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Images, transformación y optimización de imágenes.
+**Siguiente en la serie:** [Images, transformación y optimización de imágenes](/blog/cloudflare-images-guia).
 
 ## También te puede interesar
 

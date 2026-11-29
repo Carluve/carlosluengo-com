@@ -345,6 +345,14 @@ Un ejemplo: 200 GB guardados, 3 millones de escrituras y 50 millones de lecturas
 
 **Solo Enterprise:** la jurisdicción FedRAMP y cachear ficheros de más de 512 MB detrás de un dominio propio (Enterprise llega a 5 GB por defecto).
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-r2-request-error-breakdowns/): métricas de cada bucket de R2 por región y por código de error HTTP.
+- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-cloud-connector-ga/): Cloud Connector pasa a disponibilidad general: enruta peticiones a R2, Amazon S3, Google Cloud Storage, Azure Blob Storage u OCI Object Storage.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-r2-requests-per-second/): las operaciones de clase A y B de R2 también se ven como peticiones por segundo.
+
 ## Documentación oficial
 
 - [R2: visión general](https://developers.cloudflare.com/r2/) y [primeros pasos](https://developers.cloudflare.com/r2/get-started/)
@@ -360,7 +368,7 @@ Un ejemplo: 200 GB guardados, 3 millones de escrituras y 50 millones de lecturas
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** KV: almacenamiento clave-valor en el borde.
+**Siguiente en la serie:** [KV: almacenamiento clave-valor en el borde](/blog/cloudflare-kv-guia).
 
 ## También te puede interesar
 

@@ -239,6 +239,12 @@ Novedades de 2026 que conviene conocer:
 - **Regional health** (agosto): cada región decide la salud del pool con sus propias sondas. Se activa con `health_sources = ["regional", "global"]`.
 - **Pool sets** (agosto): por API, asocian ubicaciones a pools. Son lo recomendado frente a `region_pools` y `country_pools`.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-private-lb-session-affinity/): los balanceadores privados mantienen a cada usuario en el mismo servidor (afinidad de sesión).
+
 ## Documentación oficial
 
 - [Load Balancing](https://developers.cloudflare.com/load-balancing/) y [componentes](https://developers.cloudflare.com/load-balancing/understand-basics/load-balancing-components/)

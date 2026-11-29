@@ -219,7 +219,7 @@ AI Crawl Control no tiene coste en ningún plan. Lo que cambia con Bot Managemen
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Browser Isolation, navegación aislada.
+**Siguiente en la serie:** [Browser Isolation, navegación aislada](/blog/cloudflare-browser-isolation-guia).
 
 ## También te puede interesar
 

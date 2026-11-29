@@ -225,7 +225,7 @@ Límites de la cuenta y de formato:
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Email Security y DMARC Management.
+**Siguiente en la serie:** [Email Security y DMARC Management](/blog/cloudflare-email-security-guia).
 
 ## También te puede interesar
 

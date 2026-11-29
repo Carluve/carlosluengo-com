@@ -257,6 +257,12 @@ Precios:
 
 Nada de AI Gateway es exclusivo de Enterprise.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-provider-key-security/): AI Gateway muestra la actividad de las claves de proveedor y señala las que llevan más de 90 días sin usarse.
+
 ## Documentación oficial
 
 - [AI Gateway: visión general](https://developers.cloudflare.com/ai-gateway/) y [primeros pasos](https://developers.cloudflare.com/ai-gateway/get-started/)
@@ -271,7 +277,7 @@ Nada de AI Gateway es exclusivo de Enterprise.
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Vectorize y AI Search.
+**Siguiente en la serie:** [Vectorize y AI Search](/blog/cloudflare-vectorize-ai-search-guia).
 
 ## También te puede interesar
 

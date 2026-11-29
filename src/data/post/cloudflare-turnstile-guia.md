@@ -364,7 +364,7 @@ Turnstile es gratuito y sus límites no dependen del plan de tus zonas. Lo que e
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** DDoS: qué protege Cloudflare de serie y cómo ajustarlo.
+**Siguiente en la serie:** [DDoS: qué protege Cloudflare de serie y cómo ajustarlo](/blog/cloudflare-ddos-guia).
 
 ## También te puede interesar
 

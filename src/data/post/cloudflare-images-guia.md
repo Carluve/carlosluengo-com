@@ -264,6 +264,17 @@ Otros límites:
 - Binding: entrada de hasta 20 MB.
 - SVG no se redimensiona; se sirve saneado.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-tiff-input-support/): Images acepta TIFF como formato de entrada.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-configurable-sharpening/): enfoque gaussiano en Images, además del de caja.
+- [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-hosted-image-delivery-analytics/): analítica de entrega de hasta 30 días para las imágenes alojadas.
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-expanded-metadata-preservation/): Images conserva metadatos XMP y más EXIF, y mapea IPTC-IIM de JPEG a XMP.
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-avif-in-polish/): Polish también convierte JPEG y PNG a AVIF, y solo lo usa cuando el resultado pesa menos.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-worker-scoped-url-transformations/): las transformaciones por URL funcionan directamente en subdominios workers.dev con configuración por Worker.
+
 ## Documentación oficial
 
 - [Cloudflare Images](https://developers.cloudflare.com/images/) y [cuándo guardar en Images o en R2](https://developers.cloudflare.com/images/get-started/introduction/)
@@ -277,7 +288,7 @@ Otros límites:
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Waiting Room, la sala de espera para picos de tráfico.
+**Siguiente en la serie:** [Waiting Room, la sala de espera para picos de tráfico](/blog/cloudflare-waiting-room-guia).
 
 ## También te puede interesar
 

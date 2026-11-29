@@ -230,7 +230,7 @@ Solo Enterprise:
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Access, para proteger una aplicación sin VPN.
+**Siguiente en la serie:** [Access, para proteger una aplicación sin VPN](/blog/cloudflare-access-guia).
 
 ## También te puede interesar
 

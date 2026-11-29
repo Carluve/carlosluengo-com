@@ -261,6 +261,15 @@ La pestaña **Metrics** del namespace muestra peticiones, duración, memoria y, 
 **Límite de gasto.** En **Billing › Spend Management**, Durable Objects tiene una fila propia, separada de la de Workers. Al alcanzar el límite, Cloudflare bloquea las operaciones hasta el siguiente periodo, pero el almacenamiento se sigue cobrando.
 
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-durable-objects-reactivation-placement/): un Durable Object inactivo vuelve a arrancar, siempre que se puede, en la máquina que lo ejecutó la última vez, con menos arranques en frío.
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-durable-objects-request-routing/): menos viajes de ida y vuelta para conectar con un Durable Object cuando hay que seguir un registro de reenvío.
+- [13-nov](https://developers.cloudflare.com/changelog/post/2026-11-13-spend-management/): Spend Management, en beta: límites de gasto duros y alertas por correo para Workers y Durable Objects en pago por uso; al llegar al límite se rechazan invocaciones nuevas y se pausan Cron Triggers y consumidores de Queues, pero los static assets siguen sirviéndose.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-durable-objects-runtime-update-reliability/): el almacenamiento de los Durable Objects tolera mejor los reinicios de máquinas durante las actualizaciones del runtime.
+
 ## Documentación oficial
 
 - [Qué son los Durable Objects](https://developers.cloudflare.com/durable-objects/concepts/what-are-durable-objects/), [primeros pasos](https://developers.cloudflare.com/durable-objects/get-started/) y [buenas prácticas](https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/)
@@ -275,7 +284,7 @@ La pestaña **Metrics** del namespace muestra peticiones, duración, memoria y, 
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Queues: tareas en segundo plano.
+**Siguiente en la serie:** [Queues: tareas en segundo plano](/blog/cloudflare-queues-guia).
 
 ## También te puede interesar
 

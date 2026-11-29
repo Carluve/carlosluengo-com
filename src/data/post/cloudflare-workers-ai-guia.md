@@ -276,6 +276,13 @@ Los modelos en beta pueden tener límites más bajos.
 - Guarda metadatos operativos (modelo, tamaños, tokens, neuronas, latencia, códigos de error), sin el contenido.
 - Los modelos son de terceros y cada uno tiene su licencia. Revísala antes de usarlo en producción.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-embeddinggemma-2-workers-ai/): EmbeddingGemma 2 (`@cf/google/embeddinggemma-2`): embeddings multimodales de 768 dimensiones, contexto de 8.192 tokens y más de 100 idiomas.
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-inkling-2-small-workers-ai/): Inkling 2 Small, de Thinking Machines Lab, llega a Workers AI: según el changelog, el primer modelo abierto de frontera de un laboratorio estadounidense en la plataforma.
+
 ## Documentación oficial
 
 - [Workers AI: visión general](https://developers.cloudflare.com/workers-ai/) y [catálogo de modelos](https://developers.cloudflare.com/workers-ai/models/)
@@ -290,7 +297,7 @@ Los modelos en beta pueden tener límites más bajos.
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Clef y Clairic: los modelos propios de Cloudflare.
+**Siguiente en la serie:** [Clef y Clairic: los modelos propios de Cloudflare](/blog/cloudflare-clef-clairic-guia).
 
 ## También te puede interesar
 
