@@ -154,75 +154,75 @@ Lo anterior es lo que más impacto tiene. El [changelog](https://developers.clou
 
 - [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-local-flag-store/): Flagship evalúa los flags contra un almacén local en desarrollo, sin tocar producción.
 - [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-request-signal-default/): `request.signal` avisa por defecto cuando el cliente se desconecta, para los Workers con fecha de compatibilidad 2026-11-17 o posterior; ya no hace falta el flag `enable_request_signal`.
-- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-rate-limit-weighted-requests/): El binding de Rate Limiting acepta un `delta` en `limit()`, para que una operación cara consuma más unidades del mismo límite.
+- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-rate-limit-weighted-requests/): el binding de Rate Limiting acepta un `delta` en `limit()`, para que una operación cara consuma más unidades del mismo límite.
 - [10-nov](https://developers.cloudflare.com/changelog/post/2026-11-10-rust-sdk/): Flagship tiene SDK oficial para Rust (crate `cloudflare-flagship`), sobre OpenFeature.
-- [10-nov](https://developers.cloudflare.com/changelog/post/2026-11-10-per-workflow-concurrency-limits/): Cada Workflow puede tener su propio límite de instancias simultáneas, útil para proteger una base de datos o una API de terceros ([guía de Workflows](/blog/cloudflare-workflows-guia)).
+- [10-nov](https://developers.cloudflare.com/changelog/post/2026-11-10-per-workflow-concurrency-limits/): cada Workflow puede tener su propio límite de instancias simultáneas, útil para proteger una base de datos o una API de terceros ([guía de Workflows](/blog/cloudflare-workflows-guia)).
 - [10-nov](https://developers.cloudflare.com/changelog/post/2026-11-10-user-scoped-github-repositories/): Workers Builds y Pages muestran los repositorios según tu propia cuenta de GitHub.
 - [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-custom-api-headers/): Wrangler 4.160.0 y `cf` admiten cabeceras propias en las llamadas a la API con `CLOUDFLARE_API_HEADERS`.
-- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-static-assets-base-path/): Los static assets de un Worker se pueden servir bajo un prefijo como `/blog/` con `assets.base_path`, sin reorganizar la salida del build ([guía de static assets](/blog/cloudflare-static-assets-guia)).
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-static-assets-base-path/): los static assets de un Worker se pueden servir bajo un prefijo como `/blog/` con `assets.base_path`, sin reorganizar la salida del build ([guía de static assets](/blog/cloudflare-static-assets-guia)).
 - [16-nov](https://developers.cloudflare.com/changelog/post/2026-11-16-local-artifacts-development/): Artifacts funciona en local: crear repos, importar por HTTPS y hacer clone y push con Git antes de desplegar.
 - [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-dispatch-namespace-rename-removed/): Workers for Platforms: los dispatch namespaces ya no se pueden renombrar, y los nuevos siguen las reglas de nombres de los Workers (25-nov).
-- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-previews-profiling/): Perfiles de CPU y memoria en las previsualizaciones: ves lo que cuesta un pull request antes de fusionarlo.
-- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-namespace-scoped-roles/): Se puede dar acceso a los Workers de un dispatch namespace concreto sin abrir el resto de la cuenta.
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-previews-profiling/): perfiles de CPU y memoria en las previsualizaciones: ves lo que cuesta un pull request antes de fusionarlo.
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-namespace-scoped-roles/): se puede dar acceso a los Workers de un dispatch namespace concreto sin abrir el resto de la cuenta.
 - [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-agent-feedback/): `cf feedback` envía informes de errores y sugerencias directamente a Cloudflare, también desde agentes conectados por MCP.
 
 ### Durable Objects, D1, R2 y Hyperdrive
 
-- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-r2-request-error-breakdowns/): Métricas de cada bucket de R2 por región y por código de error HTTP ([guía de R2](/blog/cloudflare-r2-guia)).
-- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-durable-objects-reactivation-placement/): Un Durable Object inactivo vuelve a arrancar, siempre que se puede, en la máquina que lo ejecutó la última vez, con menos arranques en frío ([guía](/blog/cloudflare-durable-objects-guia)).
-- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-durable-objects-request-routing/): Menos viajes de ida y vuelta para conectar con un Durable Object cuando hay que seguir un registro de reenvío.
+- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-r2-request-error-breakdowns/): métricas de cada bucket de R2 por región y por código de error HTTP ([guía de R2](/blog/cloudflare-r2-guia)).
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-durable-objects-reactivation-placement/): un Durable Object inactivo vuelve a arrancar, siempre que se puede, en la máquina que lo ejecutó la última vez, con menos arranques en frío ([guía](/blog/cloudflare-durable-objects-guia)).
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-durable-objects-request-routing/): menos viajes de ida y vuelta para conectar con un Durable Object cuando hay que seguir un registro de reenvío.
 - [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-d1-export-virtual-tables/): D1 exporta bases de datos con tablas virtuales, como las de búsqueda de texto FTS5 o los índices espaciales R*Tree ([guía de D1](/blog/cloudflare-d1-guia)).
 - [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-hyperdrive-vpc-custom-ca-mtls/): Hyperdrive conecta con bases de datos privadas por Workers VPC usando una CA propia y mTLS, incluido Amazon RDS.
-- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-hyperdrive-planetscale-startup-program/): Los clientes del Startup Program pueden crear bases de datos PlanetScale (Postgres y MySQL) desde Cloudflare, con créditos según el nivel.
-- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-durable-objects-runtime-update-reliability/): El almacenamiento de los Durable Objects tolera mejor los reinicios de máquinas durante las actualizaciones del runtime.
-- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-r2-requests-per-second/): Las operaciones de clase A y B de R2 también se ven como peticiones por segundo (19-nov).
-- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-k2-metrics/): Métricas de K2 en el panel y en la API de GraphQL: producción, consumo, almacenamiento y retraso de cada suscripción.
+- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-hyperdrive-planetscale-startup-program/): los clientes del Startup Program pueden crear bases de datos PlanetScale (Postgres y MySQL) desde Cloudflare, con créditos según el nivel.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-durable-objects-runtime-update-reliability/): el almacenamiento de los Durable Objects tolera mejor los reinicios de máquinas durante las actualizaciones del runtime.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-r2-requests-per-second/): las operaciones de clase A y B de R2 también se ven como peticiones por segundo (19-nov).
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-k2-metrics/): métricas de K2 en el panel y en la API de GraphQL: producción, consumo, almacenamiento y retraso de cada suscripción.
 - [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-update-sink-credentials-and-pipelines/): Basin Pipelines: se pueden cambiar las credenciales de un sink sin borrarlo ([guía de Basin](/blog/cloudflare-basin-guia)).
 
 ### IA, agentes y Browser Run
 
 - [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-crawl-result-diagnostics/): Browser Run `/crawl` indica el resultado de cada URL y el estado de `robots.txt` ([guía de Browser Run](/blog/cloudflare-browser-run-guia)).
-- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-pi-harness-pi-1-5/): El Agents SDK v0.33.0 pasa a Pi 1.5, con muchas menos escrituras al almacenamiento durante el streaming.
+- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-pi-harness-pi-1-5/): el Agents SDK v0.33.0 pasa a Pi 1.5, con muchas menos escrituras al almacenamiento durante el streaming.
 - [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-provider-key-security/): AI Gateway muestra la actividad de las claves de proveedor y señala las que llevan más de 90 días sin usarse.
 - [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-markdown-for-agents-observability/): Markdown for Agents pasa a disponibilidad general, con analítica de conversiones y trazas de fallos.
-- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-nanocode-on-workers/): El arnés de agentes Nanocode corre en Durable Objects, con historial persistente.
-- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-exo-on-cloudflare/): Los agentes de Exo corren en Cloudflare, con Durable Objects y Sandboxes.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-nanocode-on-workers/): el arnés de agentes Nanocode corre en Durable Objects, con historial persistente.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-exo-on-cloudflare/): los agentes de Exo corren en Cloudflare, con Durable Objects y Sandboxes.
 - [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-d1-data-source/): AI Search indexa filas de D1 como fuente de datos, en beta.
 - [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-inkling-2-small-workers-ai/): Inkling 2 Small, de Thinking Machines Lab, llega a Workers AI: según el changelog, el primer modelo abierto de frontera de un laboratorio estadounidense en la plataforma.
 - [13-nov](https://developers.cloudflare.com/changelog/post/2026-11-13-terraform-namespaces/): AI Search se gestiona con Terraform en cualquier namespace (proveedor 5.29.0).
-- [13-nov](https://developers.cloudflare.com/changelog/post/2026-11-13-quick-actions-local-dev/): Las Quick Actions de Browser Run funcionan en local con `wrangler dev`.
+- [13-nov](https://developers.cloudflare.com/changelog/post/2026-11-13-quick-actions-local-dev/): las Quick Actions de Browser Run funcionan en local con `wrangler dev`.
 - [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-file-summaries/): AI Search puede generar resúmenes, temas y palabras clave de cada documento al indexarlo ([guía de AI Search](/blog/cloudflare-vectorize-ai-search-guia)).
 - [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-agent-lee-attachments/): Agent Lee, el asistente del panel, acepta capturas, PDF y ficheros de logs o configuración.
 - [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-snapshot-all-formats/): `/snapshot` devuelve también PDF, enlaces, elementos extraídos y JSON en una sola carga de la página.
-- [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-pi-harness-pi-1-6/): El Agents SDK v0.34.0 pasa a Pi 1.6: una herramienta puede esperar a una persona o a un plazo sin mantener despierto el Durable Object.
+- [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-pi-harness-pi-1-6/): el Agents SDK v0.34.0 pasa a Pi 1.6: una herramienta puede esperar a una persona o a un plazo sin mantener despierto el Durable Object.
 
 ### Seguridad, bots y aplicaciones
 
 - [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-account-abuse-protection-dashboard/): Account Abuse Protection (acceso anticipado) estrena panel para investigar inicios de sesión y altas.
 - [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-aap-ai-assistant-scope/): Account Abuse Protection muestra qué asistente de IA hace un login o un alta y en nombre de qué cuenta.
 - [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-cve-2026-98432-managed-rule/): Network Firewall: regla gestionada, desactivada por defecto, para la vulnerabilidad de TCP en Linux CVE-2026-98432.
-- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-partitioned-bm-cookie/): La cookie `__cf_bm` lleva el atributo `Partitioned` cuando se puede, para que funcione dentro de iframes de otros sitios ([guía de bots](/blog/cloudflare-bots-guia)).
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-partitioned-bm-cookie/): la cookie `__cf_bm` lleva el atributo `Partitioned` cuando se puede, para que funcione dentro de iframes de otros sitios ([guía de bots](/blog/cloudflare-bots-guia)).
 - [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-web-assets-metric-views/): API Shield: vistas por tráfico, errores, latencia, tamaño y seguridad en Web Assets › Operations ([guía de API Shield](/blog/cloudflare-api-shield-guia)).
 - [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-ai-security-for-apps-terraform/): AI Security for Apps se gestiona con Terraform (proveedor 5.29.0).
-- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-custom-rules-payload-logging/): El payload logging llega a las reglas personalizadas del WAF, para clientes Enterprise.
-- [24-nov](https://developers.cloudflare.com/changelog/post/scheduled-waf-release/): El WAF anuncia los cambios programados de reglas gestionadas para el 1 de diciembre ([guía del WAF](/blog/cloudflare-waf-guia)).
-- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-ai-security-prompt-logging/): Nuevo modo de registrar los prompts de AI Security for Apps con payload logging.
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-custom-rules-payload-logging/): el payload logging llega a las reglas personalizadas del WAF, para clientes Enterprise.
+- [24-nov](https://developers.cloudflare.com/changelog/post/scheduled-waf-release/): el WAF anuncia los cambios programados de reglas gestionadas para el 1 de diciembre ([guía del WAF](/blog/cloudflare-waf-guia)).
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-ai-security-prompt-logging/): nuevo modo de registrar los prompts de AI Security for Apps con payload logging.
 
 ### Zero Trust, SASE y red
 
-- [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-service-token-tags/): Los service tokens de Access admiten hasta cinco etiquetas, utilizables en las políticas ([guía de Access](/blog/cloudflare-access-guia)).
+- [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-service-token-tags/): los service tokens de Access admiten hasta cinco etiquetas, utilizables en las políticas ([guía de Access](/blog/cloudflare-access-guia)).
 - [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-granular-keyboard-controls/): Browser Isolation añade un modo de teclado de solo lectura, en beta: bloquea escribir pero deja buscar, copiar y hacer zoom ([guía](/blog/cloudflare-browser-isolation-guia)).
-- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-private-lb-session-affinity/): Los balanceadores privados mantienen a cada usuario en el mismo servidor (afinidad de sesión) ([guía de Load Balancing](/blog/cloudflare-load-balancing-guia)).
-- [5-nov](https://developers.cloudflare.com/changelog/post/2026-11-05-expiring-policies/): Las políticas de Email security pueden caducar en una fecha, en todos los planes ([guía](/blog/cloudflare-email-security-guia)).
-- [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-fast-flux-detection-ueba/): La analítica de comportamiento (UEBA) detecta fast flux, una técnica de DNS que cambia muy rápido las IP de un dominio.
+- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-private-lb-session-affinity/): los balanceadores privados mantienen a cada usuario en el mismo servidor (afinidad de sesión) ([guía de Load Balancing](/blog/cloudflare-load-balancing-guia)).
+- [5-nov](https://developers.cloudflare.com/changelog/post/2026-11-05-expiring-policies/): las políticas de Email security pueden caducar en una fecha, en todos los planes ([guía](/blog/cloudflare-email-security-guia)).
+- [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-fast-flux-detection-ueba/): la analítica de comportamiento (UEBA) detecta fast flux, una técnica de DNS que cambia muy rápido las IP de un dominio.
 - [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-improved-investigation-search/): Email security unifica la búsqueda de investigaciones, con filtros y autocompletado, y guarda las cinco últimas búsquedas (19-nov).
-- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-leaked-service-token-recovery/): Si un service token de Access aparece en un repo público, GitHub lo detecta, Access lo desactiva y avisa a los administradores.
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-leaked-service-token-recovery/): si un service token de Access aparece en un repo público, GitHub lo detecta, Access lo desactiva y avisa a los administradores.
 - [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-cloudflared-matrix-path-parameters/): Tunnel 2026.11.0 normaliza también los parámetros de ruta con punto y coma antes de aplicar las reglas ([guía de Tunnel](/blog/cloudflare-tunnel-guia)).
 - [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-appliance-ha-secondary-gateway/): Cloudflare One Appliance: cada equipo de un par de alta disponibilidad puede tener su propia puerta de enlace WAN ([guía de WAN](/blog/cloudflare-wan-guia)).
-- [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-risk-score-timeline-view/): La puntuación de riesgo de usuario agrupa los eventos en una línea temporal.
+- [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-risk-score-timeline-view/): la puntuación de riesgo de usuario agrupa los eventos en una línea temporal.
 - [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-saml-idp-certificate-discovery/): Access descarga los certificados de firma desde los metadatos del proveedor SAML, sin subirlos a mano.
-- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-redesigned-dashboard/): Nuevo panel de Spectrum, sin cambios en las aplicaciones existentes.
-- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-qos-provisioned-bandwidth/): El tráfico priorizado funciona en circuitos WAN más lentos que el puerto del appliance.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-redesigned-dashboard/): nuevo panel de Spectrum, sin cambios en las aplicaciones existentes.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-appliance-qos-provisioned-bandwidth/): el tráfico priorizado funciona en circuitos WAN más lentos que el puerto del appliance.
 
 ### Rules, caché, imágenes y vídeo
 
@@ -232,21 +232,21 @@ Lo anterior es lo que más impacto tiene. El [changelog](https://developers.clou
 - [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-tiff-input-support/): Images acepta TIFF como formato de entrada ([guía de Images](/blog/cloudflare-images-guia)).
 - [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-consistent-optimization-interfaces/): Images unifica los nombres de sus opciones entre la URL y los Workers.
 - [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-ll-hls-b-frame-warning/): Stream avisa si un directo LL-HLS lleva B-frames, la causa más habitual de cortes.
-- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-configurable-sharpening/): Enfoque gaussiano en Images, además del de caja.
-- [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-hosted-image-delivery-analytics/): Analítica de entrega de hasta 30 días para las imágenes alojadas.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-configurable-sharpening/): enfoque gaussiano en Images, además del de caja.
+- [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-hosted-image-delivery-analytics/): analítica de entrega de hasta 30 días para las imágenes alojadas.
 - [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-expanded-metadata-preservation/): Images conserva metadatos XMP y más EXIF, y mapea IPTC-IIM de JPEG a XMP.
-- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-range-requests-content-encoding/): Las peticiones con rango respetan el `Accept-Encoding` del cliente ([guía de caché](/blog/cloudflare-cdn-cache-guia)).
-- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-multipart-inspection-fields/): Cinco campos nuevos para inspeccionar cuerpos multipart en Rules (27-nov).
-- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-parsed-response-cookies/): Las expresiones de Rules leen las cookies de la respuesta por nombre.
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-range-requests-content-encoding/): las peticiones con rango respetan el `Accept-Encoding` del cliente ([guía de caché](/blog/cloudflare-cdn-cache-guia)).
+- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-multipart-inspection-fields/): cinco campos nuevos para inspeccionar cuerpos multipart en Rules (27-nov).
+- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-parsed-response-cookies/): las expresiones de Rules leen las cookies de la respuesta por nombre.
 
 ### Cuenta, DNS y Radar
 
-- [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-user-api-token-redesign/): Nuevo flujo para crear tokens de API de usuario, igual que los de cuenta.
-- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-radar-bots-directory-botbase/): El directorio de bots de Radar se rediseña sobre BotBase, el catálogo de bots y agentes de Cloudflare.
+- [6-nov](https://developers.cloudflare.com/changelog/post/2026-11-06-user-api-token-redesign/): nuevo flujo para crear tokens de API de usuario, igual que los de cuenta.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-radar-bots-directory-botbase/): el directorio de bots de Radar se rediseña sobre BotBase, el catálogo de bots y agentes de Cloudflare.
 - [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-radar-as-types/): Radar clasifica cada sistema autónomo como ISP de acceso, hosting/nube/contenido u organización.
 - [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-radar-zero-wire-cves/): Zero Wire tiene una página por cada CVE publicada (20-nov).
-- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-remove-foundation-dns-boolean/): La API de DNS deja de aceptar el booleano `foundation_dns`: usa `nameservers.type: "cloudflare.advanced"` ([guía de DNS](/blog/cloudflare-dns-dnssec-guia)).
-- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-2fa-enrollment-email-verification/): Si entras con Apple, GitHub o Google, ya puedes activar el 2FA con un código por correo, sin contraseña de Cloudflare.
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-remove-foundation-dns-boolean/): la API de DNS deja de aceptar el booleano `foundation_dns`: usa `nameservers.type: "cloudflare.advanced"` ([guía de DNS](/blog/cloudflare-dns-dnssec-guia)).
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-2fa-enrollment-email-verification/): si entras con Apple, GitHub o Google, ya puedes activar el 2FA con un código por correo, sin contraseña de Cloudflare.
 
 ## Del blog: ingeniería, investigación y política
 
