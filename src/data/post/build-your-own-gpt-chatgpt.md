@@ -11,6 +11,8 @@ tags:
   - 'custom gpts'
   - 'tutorial'
 lang: 'en'
+metadata:
+  title: 'How to Build Your Own GPT in ChatGPT: Step by Step'
 ---
 
 ---

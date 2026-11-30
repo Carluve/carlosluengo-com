@@ -13,6 +13,8 @@ tags:
   - 'serverless'
   - 'edge computing'
 lang: 'en'
+metadata:
+  title: 'Deploying a Tiny App at the Edge with Cloudflare Workers'
 ---
 
 > **Update:** the demo at `cloudflare.carlosluengo.es` is no longer online. The walkthrough below still applies.

@@ -11,6 +11,8 @@ tags:
   - 'apcs'
   - 'academic publishing'
 lang: 'en'
+metadata:
+  title: 'Navigating APCs and Prestige Publishing: A PhD Guide'
 ---
 
 ## What Are APCs and Why Do They Matter?

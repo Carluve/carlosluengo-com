@@ -12,6 +12,8 @@ tags:
   - 'seguridad'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'CASB de Cloudflare: seguridad de tus aplicaciones SaaS'
 ---
 
 > **Serie Cloudflare, parte 39 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

@@ -12,6 +12,8 @@ tags:
   - 'workers'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Email Routing y Email Service en Cloudflare'
 ---
 
 > **Serie Cloudflare, parte 24 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

@@ -11,6 +11,8 @@ tags:
   - 'ai tools'
   - 'productivity'
 lang: 'en'
+metadata:
+  title: 'Cursor''s Free Tier: AI-Powered Coding for Everyone'
 ---
 
 ### What is Cursor?

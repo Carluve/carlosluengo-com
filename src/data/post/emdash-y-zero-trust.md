@@ -9,6 +9,8 @@ tags:
   - 'cloudflare'
   - 'infraestructura'
 lang: 'en'
+metadata:
+  title: 'EmDash and Zero Trust: Cloudflare''s WordPress Successor'
 ---
 
 ## Introduction

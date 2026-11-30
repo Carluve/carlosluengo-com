@@ -13,6 +13,8 @@ tags:
   - 'seguridad'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'SSL/TLS en Cloudflare: certificados, Origin CA y modos'
 ---
 
 > **Serie Cloudflare, parte 3 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

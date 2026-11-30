@@ -12,6 +12,8 @@ tags:
   - 'zero trust'
   - 'mcp'
 lang: 'es'
+metadata:
+  title: 'El plano de control de un agente: Zero Trust para IA'
 ---
 
 Un agente que solo responde es un buscador con buena prosa. Un agente que actúa es otra cosa: abre tickets, consulta servidores, guarda ficheros y llama a APIs. Es un empleado nuevo con llaves. Antes de darle el primer juego, conviene responder tres preguntas. ¿Qué puede alcanzar? ¿Con la identidad de quién? ¿Quién lo registra?

@@ -12,6 +12,8 @@ tags:
   - 'pci dss'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Seguridad del lado del cliente en Cloudflare y PCI DSS 4.0'
 ---
 
 > **Serie Cloudflare, parte 30 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

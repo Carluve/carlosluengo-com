@@ -12,6 +12,8 @@ tags:
   - 'sustainability'
   - 'publishing'
 lang: 'en'
+metadata:
+  title: 'Innovation and Knowledge Management: 20 Years of Research'
 ---
 
 We have a new article out. _“From firm-centric to societal: the conceptual evolution of innovation and knowledge management research (2003–2025)”_ has just been published online in the **European Journal of Innovation Management** (Emerald). I co-authored it with **María Teresa de Val Núñez** and **José Andrés Gómez Gandía**, from the Universidad de Alcalá.

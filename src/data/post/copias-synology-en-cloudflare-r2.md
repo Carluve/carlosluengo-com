@@ -9,6 +9,8 @@ tags:
   - 'cloudflare'
   - 'infraestructura'
 lang: 'en'
+metadata:
+  title: 'Backing Up Synology to Cloudflare R2: A Practical Guide'
 ---
 
 ## Why Cloudflare R2 is a strong target for Synology backups

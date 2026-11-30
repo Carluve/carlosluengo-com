@@ -13,6 +13,8 @@ tags:
   - 'inteligencia artificial'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Vectorize y AI Search: búsqueda semántica y RAG'
 ---
 
 > **Serie Cloudflare, parte 46 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

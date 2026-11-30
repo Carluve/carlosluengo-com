@@ -13,6 +13,8 @@ tags:
   - 'code automation'
   - 'free software'
 lang: 'en'
+metadata:
+  title: 'Trae.ai: A Free AI-Powered IDE for Developers'
 ---
 
 - Built on a customized version of **VS Code**.

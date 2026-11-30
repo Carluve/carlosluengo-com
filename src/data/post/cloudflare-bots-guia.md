@@ -12,6 +12,8 @@ tags:
   - 'ia'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Bots en Cloudflare: Bot Fight Mode y bots verificados'
 ---
 
 > **Serie Cloudflare, parte 8 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

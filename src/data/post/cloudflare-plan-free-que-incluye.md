@@ -12,6 +12,8 @@ tags:
   - 'workers'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Plan Free de Cloudflare: qué incluye y sus límites'
 ---
 
 > **Serie Cloudflare.** Antes de entrar servicio a servicio, conviene saber qué se puede hacer sin pagar nada. Este post sirve de mapa para el resto de la serie.

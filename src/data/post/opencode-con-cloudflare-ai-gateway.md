@@ -9,6 +9,8 @@ tags:
   - 'cloudflare'
   - 'infraestructura'
 lang: 'en'
+metadata:
+  title: 'OpenCode with Cloudflare AI Gateway and Unified Billing'
 ---
 
 ## Why this pairing works

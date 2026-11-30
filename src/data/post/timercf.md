@@ -9,6 +9,8 @@ tags:
   - 'cloudflare'
   - 'infraestructura'
 lang: 'en'
+metadata:
+  title: 'Building TimerCF: An Event Countdown on Cloudflare Workers'
 ---
 
 ## Overview
