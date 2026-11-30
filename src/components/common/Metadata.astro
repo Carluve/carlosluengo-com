@@ -88,9 +88,17 @@ const mergedTwitter = merge(
     : {}
 );
 
+// Search results cut titles at roughly 60 characters. When the site-name suffix
+// would push a title past that, the page's own title is shown alone so the
+// words that matter are the ones that stay visible.
+const TITLE_MAX = 60;
+const baseTitle = title || METADATA?.title?.default || '';
+const template = METADATA?.title?.template || '%s';
+const useTemplate = !ignoreTitleTemplate && template.replace('%s', baseTitle).length <= TITLE_MAX;
+
 const seoProps: SEOProps = {
-  title: title || METADATA?.title?.default || '',
-  titleTemplate: ignoreTitleTemplate ? '%s' : METADATA?.title?.template || '%s',
+  title: baseTitle,
+  titleTemplate: useTemplate ? template : '%s',
   canonical: canonical,
   noindex:
     typeof robots?.index !== 'undefined'

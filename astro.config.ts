@@ -72,7 +72,9 @@ export default defineConfig({
       // Markdown and llms.txt twins are for answer engines, not for the sitemap.
       // Tag pages are noindex (src/config.yaml), so listing them would only
       // earn "Submitted URL marked noindex" warnings in Search Console.
-      filter: (page) => !/\.(md|txt)$/.test(page) && !/\/404\/?$/.test(page) && !/\/tag\//.test(page),
+      // Blog pages 2+ are noindex too (src/pages/[...blog]/[...page].astro).
+      filter: (page) =>
+        !/\.(md|txt)$/.test(page) && !/\/404\/?$/.test(page) && !/\/tag\//.test(page) && !/\/blog\/\d+\/?$/.test(page),
     }),
     mdx(),
     icon({

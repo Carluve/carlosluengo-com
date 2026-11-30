@@ -83,8 +83,11 @@ const articleSchema = {
   description: post.excerpt,
   datePublished: post.publishDate.toISOString(),
   dateModified: (post.updateDate ?? post.publishDate).toISOString(),
-  author: { '@id': PERSON_ID },
+  // Name and URL inline as well as the @id: some answer engines read a single
+  // block and do not resolve references into the site-wide @graph.
+  author: { '@type': 'Person', '@id': PERSON_ID, name: 'Carlos Luengo Vera', url: 'https://carlosluengo.com/about' },
   publisher: { '@id': PERSON_ID },
+  ...(post.readingTime ? { timeRequired: `PT${Math.ceil(post.readingTime)}M` } : {}),
   isPartOf: { '@id': WEBSITE_ID },
   ...(imageUrl ? { image: imageUrl.startsWith('http') ? imageUrl : new URL(imageUrl, Astro.site).toString() } : {}),
   ...(post.category ? { articleSection: post.category.title } : {}),
