@@ -709,5 +709,13 @@
 /tag/backup/ /blog/copias-synology-en-cloudflare-r2 301
 /sitemap /sitemap-index.xml 301
 /sitemap/ /sitemap-index.xml 301
+/posts/cloudflare-tunnel-portainer-zero-trust /blog/cloudflare-tunnel-y-portainer-con-zero-trust 301
+/posts/cloudflare-tunnel-portainer-zero-trust/ /blog/cloudflare-tunnel-y-portainer-con-zero-trust 301
+/tag/homelab /tag/infraestructura 301
+/tag/homelab/ /tag/infraestructura 301
+/tag/docker /tag/infraestructura 301
+/tag/docker/ /tag/infraestructura 301
+/tag/information-literacy /blog 301
+/tag/information-literacy/ /blog 301
 # Hugo-era tag URLs: /tags/<tag>/ is now /tag/<tag>.
 /tags/* /tag/:splat 301
