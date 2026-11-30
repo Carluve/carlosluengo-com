@@ -5,7 +5,7 @@
  * link to the index and the three latest parts.
  */
 import { Icon } from 'astro-icon/components';
-import { getPermalink } from '~/utils/permalinks';
+import { getPermalink, POST_PERMALINK_PATTERN } from '~/utils/permalinks';
 import { localizePath } from '~/i18n/utils';
 import { publicadas, type Serie } from '~/data/series';
 import type { Lang } from '~/i18n/ui';
@@ -83,7 +83,7 @@ const txt = en
           latest.map((p) => (
             <li>
               <a
-                href={getPermalink(p.slug as string, 'post')}
+                href={getPermalink(POST_PERMALINK_PATTERN.replace('%slug%', p.slug as string), 'post')}
                 class="group flex items-start gap-3 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 <span class="inline-flex h-7 min-w-7 shrink-0 items-center justify-center rounded-md bg-primary px-1.5 text-xs font-semibold tabular-nums text-white">

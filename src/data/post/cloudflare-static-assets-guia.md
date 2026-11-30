@@ -12,6 +12,8 @@ tags:
   - 'pages'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Sitios estáticos en Workers: static assets y SPA'
 ---
 
 > **Serie Cloudflare, parte 27 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

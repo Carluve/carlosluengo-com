@@ -13,6 +13,8 @@ tags:
   - 'comet'
   - 'spotify'
 lang: 'en'
+metadata:
+  title: 'Migrating Playlists from Spotify to Apple Music with Comet'
 ---
 
 ## What is Comet?

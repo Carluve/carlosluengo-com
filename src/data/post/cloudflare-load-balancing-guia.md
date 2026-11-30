@@ -12,6 +12,8 @@ tags:
   - 'failover'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Load Balancing en Cloudflare: failover entre orígenes'
 ---
 
 > **Serie Cloudflare, parte 31 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

@@ -10,6 +10,8 @@ tags:
   - 'medical education'
   - 'large language models'
 lang: 'en'
+metadata:
+  title: '8th ISCBE Macedonia: Optimising AI in Medical Education'
 ---
 
 ### Track: Information Systems, Data Science and Artificial Intelligence

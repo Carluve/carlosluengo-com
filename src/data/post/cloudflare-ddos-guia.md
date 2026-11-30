@@ -11,6 +11,8 @@ tags:
   - 'seguridad'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Protección DDoS en Cloudflare: qué cubre y cómo ajustarla'
 ---
 
 > **Serie Cloudflare, parte 7 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

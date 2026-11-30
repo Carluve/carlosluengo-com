@@ -10,6 +10,8 @@ tags:
   - 'productivity'
   - 'awards'
 lang: 'en'
+metadata:
+  title: 'Generative AI, Productivity and Happiness at Work'
 ---
 
 That’s the provocative idea behind the paper _“Impact of Generative AI on Workplace Productivity and Employee Well-being”_ by researchers at the Universidad de Alcalá. This in-depth study explores how large-scale AI adoption is reshaping not only productivity but also emotional health and job satisfaction in organizations.

@@ -13,6 +13,8 @@ tags:
   - 'toma de decisiones'
   - 'comunicación'
 lang: 'es'
+metadata:
+  title: 'El documento de referencia único del proyecto'
 ---
 
 > **Serie Producto, parte 3 de 10.** Un post por semana para aprender gestión de producto: la idea, una metodología paso a paso, qué hacen las grandes empresas y tips para aplicarlo mañana.

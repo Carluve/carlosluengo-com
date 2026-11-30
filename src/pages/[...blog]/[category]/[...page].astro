@@ -39,8 +39,10 @@ const breadcrumbs = [
 ];
 
 const metadata = {
-  title: `${label}${currentPage > 1 ? ` — ${t('blog.page')} ${currentPage}` : ''}`,
-  description: categoryDescription(category.slug, `${label}`, lang),
+  // "· Blog" keeps the title distinct from standalone pages such as /academia;
+  // page N gets its own description so paginated pages are not duplicates.
+  title: `${label} · Blog${currentPage > 1 ? ` — ${t('blog.page')} ${currentPage}` : ''}`,
+  description: `${categoryDescription(category.slug, `${label}`, lang)}${currentPage > 1 ? ` (${t('blog.page')} ${currentPage})` : ''}`,
   robots: {
     index: blogCategoryRobots?.index,
     follow: blogCategoryRobots?.follow,

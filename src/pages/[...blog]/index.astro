@@ -17,6 +17,7 @@ import {
 import { findImage } from '~/utils/images';
 import { isMediaRef, resolveMediaUrl } from '~/utils/media';
 import { PERSON_ID, WEBSITE_ID } from '~/data/identity';
+import { parteDeSlug } from '~/data/series';
 import { categoryLabel, localizePath, useTranslations } from '~/i18n/utils';
 import { truncateAtWord } from '~/utils/utils';
 import type { MetaData } from '~/types';
@@ -74,6 +75,8 @@ const metadata = merge(
 
 const imageUrl = isMediaRef(image) ? resolveMediaUrl(image) : typeof image === 'string' ? image : image?.src;
 
+const serieInfo = parteDeSlug(post.slug);
+
 // Article structured data. The breadcrumb trail below carries its own BreadcrumbList.
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -83,9 +86,24 @@ const articleSchema = {
   description: post.excerpt,
   datePublished: post.publishDate.toISOString(),
   dateModified: (post.updateDate ?? post.publishDate).toISOString(),
-  author: { '@id': PERSON_ID },
+  // Name and URL inline as well as the @id: some answer engines read a single
+  // block and do not resolve references into the site-wide @graph.
+  author: { '@type': 'Person', '@id': PERSON_ID, name: 'Carlos Luengo Vera', url: 'https://carlosluengo.com/about' },
   publisher: { '@id': PERSON_ID },
-  isPartOf: { '@id': WEBSITE_ID },
+  ...(post.readingTime ? { timeRequired: `PT${Math.ceil(post.readingTime)}M` } : {}),
+  // Series parts also declare the series, so answer engines can cite the
+  // part in context ("part 5 of 50") and find its index page.
+  isPartOf: serieInfo
+    ? [
+        { '@id': WEBSITE_ID },
+        {
+          '@type': 'CreativeWorkSeries',
+          name: serieInfo.serie.name,
+          url: new URL(serieInfo.serie.path, Astro.site).toString(),
+        },
+      ]
+    : { '@id': WEBSITE_ID },
+  ...(serieInfo ? { position: serieInfo.parte.part } : {}),
   ...(imageUrl ? { image: imageUrl.startsWith('http') ? imageUrl : new URL(imageUrl, Astro.site).toString() } : {}),
   ...(post.category ? { articleSection: post.category.title } : {}),
   ...(post.tags?.length ? { keywords: post.tags.map((tag) => tag.title).join(', ') } : {}),

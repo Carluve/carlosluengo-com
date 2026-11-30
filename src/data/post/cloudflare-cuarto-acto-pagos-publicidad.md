@@ -12,6 +12,8 @@ tags:
   - 'pagos'
   - 'publicidad'
 lang: 'es'
+metadata:
+  title: 'El cuarto acto de Cloudflare: pagos para agentes'
 ---
 
 > Trabajo en Cloudflare. Este post es una opinión personal basada en información pública; no representa a la compañía ni usa información interna.

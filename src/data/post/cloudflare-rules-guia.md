@@ -12,6 +12,8 @@ tags:
   - 'terraform'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'Rules en Cloudflare: redirecciones, Transform y Snippets'
 ---
 
 > **Serie Cloudflare, parte 35 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.

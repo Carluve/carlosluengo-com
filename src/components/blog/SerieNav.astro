@@ -5,7 +5,7 @@
  * Renders nothing for posts that are not in any series (src/data/series.ts).
  */
 import { Icon } from 'astro-icon/components';
-import { getPermalink } from '~/utils/permalinks';
+import { getPermalink, POST_PERMALINK_PATTERN } from '~/utils/permalinks';
 import { parteDeSlug } from '~/data/series';
 
 export interface Props {
@@ -22,7 +22,8 @@ const current = found?.parte;
 const serieParte = (n: number) => serie?.partes.find((p) => p.part === n);
 const prev = current ? serieParte(current.part - 1) : undefined;
 const next = current ? serieParte(current.part + 1) : undefined;
-const link = (s: string) => getPermalink(s, 'post');
+// Series data stores bare slugs; the post permalink pattern (blog/%slug%) adds the prefix.
+const link = (s: string) => getPermalink(POST_PERMALINK_PATTERN.replace('%slug%', s), 'post');
 ---
 
 {

@@ -13,6 +13,8 @@ tags:
   - 'finanzsim'
   - 'simulation'
 lang: 'en'
+metadata:
+  title: 'FinanzSim: An Educational Financial Management Simulator'
 ---
 
 Meet FinanzSim: My Educational Financial Management Simulator

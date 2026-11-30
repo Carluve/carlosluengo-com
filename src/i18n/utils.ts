@@ -123,6 +123,17 @@ const categories: Record<string, Record<Lang, { label: string; description: stri
     },
     en: { label: 'Tools', description: 'Tools I use and test: AI browsers, editors and everyday utilities.' },
   },
+  producto: {
+    es: {
+      label: 'Producto',
+      description:
+        'Gestión de producto en la práctica: priorizar, hablar con usuarios, escribir specs, lanzar y medir.',
+    },
+    en: {
+      label: 'Product',
+      description: 'Product management in practice: prioritising, user interviews, specs, launches and metrics.',
+    },
+  },
   charlas: {
     es: { label: 'Charlas', description: 'Charlas y comunicaciones en congresos y jornadas sobre IA y educación.' },
     en: { label: 'Talks', description: 'Talks and conference presentations on AI and education.' },

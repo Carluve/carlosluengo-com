@@ -12,6 +12,8 @@ tags:
   - 'rendimiento'
   - 'serie cloudflare'
 lang: 'es'
+metadata:
+  title: 'CDN y caché en Cloudflare: Cache Rules y Tiered Cache'
 ---
 
 > **Serie Cloudflare, parte 4 de 50.** Un post por cada servicio de Cloudflare, siempre con la misma estructura: qué es, casos de uso, arquitectura, implementación paso a paso con capturas, cómo comprobarlo, límites y la documentación oficial.
