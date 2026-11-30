@@ -191,7 +191,7 @@ export const findLatestPosts = async ({ count }: { count?: number }): Promise<Ar
 export const getStaticPathsBlogList = async ({ paginate }: { paginate: PaginateFunction }) => {
   if (!isBlogEnabled || !isBlogListRouteEnabled) return [];
   // Series parts would flood the main list: they get a summary
-  // card on its first page and their own index page (/serie-cloudflare, /serie-producto), and stay
+  // card on its first page and their own index page (/serie-cloudflare, /serie-producto, /serie-arquitecturas), and stay
   // in the category, tag, RSS and post-navigation listings.
   return paginate(await fetchMainListPosts(), {
     params: { blog: BLOG_BASE || undefined },

@@ -4,11 +4,12 @@
  */
 import { serieCloudflare } from './serie-cloudflare';
 import { serieProducto } from './serie-producto';
+import { serieArquitecturas } from './serie-arquitecturas';
 
 export type Serie = typeof serieCloudflare;
 export type SerieParte = Serie['partes'][number];
 
-export const series: Array<Serie> = [serieProducto, serieCloudflare];
+export const series: Array<Serie> = [serieArquitecturas, serieProducto, serieCloudflare];
 
 export const seriePorId = (id: string): Serie => {
   const s = series.find((x) => x.id === id);
