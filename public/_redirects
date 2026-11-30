@@ -674,3 +674,40 @@
 /producto-primeros-90-dias/ /blog/producto-primeros-90-dias 301
 /producto-que-hace-un-product-manager /blog/producto-que-hace-un-product-manager 301
 /producto-que-hace-un-product-manager/ /blog/producto-que-hace-un-product-manager 301
+
+# Old URLs still reported as 404 in Search Console (30-nov-2026). Workers static assets
+# answers a literal '+' with a 307 to %2B, so those sources are listed encoded.
+/Blog/2026/Copias%2BSynology%2Ben%2BCloudflare%2BR2 /blog/copias-synology-en-cloudflare-r2 301
+/Blog/2026/Copias%2BSynology%2Ben%2BCloudflare%2BR2/ /blog/copias-synology-en-cloudflare-r2 301
+/Blog/2026/Cloudflare%2BTunnel%2By%2BPortainer%2Bcon%2BZero%2BTrust /blog/cloudflare-tunnel-y-portainer-con-zero-trust 301
+/Blog/2026/Cloudflare%2BTunnel%2By%2BPortainer%2Bcon%2BZero%2BTrust/ /blog/cloudflare-tunnel-y-portainer-con-zero-trust 301
+/Blog/2026/EmDash%2By%2BZero%2BTrust /blog/emdash-y-zero-trust 301
+/Blog/2026/EmDash%2By%2BZero%2BTrust/ /blog/emdash-y-zero-trust 301
+/Blog/2025/AWS%2Bre%2BInvent%2B2025%2B-%2BIA%2Bag%C3%A9ntica /blog/aws-re-invent-2025-ia-agentica 301
+/Blog/2025/AWS%2Bre%2BInvent%2B2025%2B-%2BIA%2Bag%C3%A9ntica/ /blog/aws-re-invent-2025-ia-agentica 301
+/Proyectos/Cat%C3%A1logo%2Bde%2Bdemos /developer#proyectos 301
+/Proyectos/Cat%C3%A1logo%2Bde%2Bdemos/ /developer#proyectos 301
+/Proyectos/Ejercicios%2BJava /developer 301
+/Proyectos/Ejercicios%2BJava/ /developer 301
+/Proyectos/Curso%2BAWS%2BPartyRock /developer#curso-aws-partyrock 301
+/Proyectos/Curso%2BAWS%2BPartyRock/ /developer#curso-aws-partyrock 301
+/posts/synology-backup-cloudflare-r2 /blog/copias-synology-en-cloudflare-r2 301
+/posts/synology-backup-cloudflare-r2/ /blog/copias-synology-en-cloudflare-r2 301
+/posts/2025/aws-reinvent-2025-agentic-ai /blog/aws-re-invent-2025-ia-agentica 301
+/posts/2025/aws-reinvent-2025-agentic-ai/ /blog/aws-re-invent-2025-ia-agentica 301
+/posts/2025/fixing-123-math-with-jules /blog/fixing-123-math-with-jules 301
+/posts/2025/fixing-123-math-with-jules/ /blog/fixing-123-math-with-jules 301
+/posts/2025/blog-post-5 /blog/2025-05-03-trae-ai-free-ide 301
+/posts/2025/blog-post-5/ /blog/2025-05-03-trae-ai-free-ide 301
+/posts/2025/testing-amazon-q-developer-on-github /blog/testing-amazon-q-developer-on-github 301
+/posts/2025/testing-amazon-q-developer-on-github/ /blog/testing-amazon-q-developer-on-github 301
+/posts/2025/ai-education-observatory /blog/ai-education-observatory 301
+/posts/2025/ai-education-observatory/ /blog/ai-education-observatory 301
+/posts/2025/build-your-own-gpt-chatgpt /blog/build-your-own-gpt-chatgpt 301
+/posts/2025/build-your-own-gpt-chatgpt/ /blog/build-your-own-gpt-chatgpt 301
+/tag/backup /blog/copias-synology-en-cloudflare-r2 301
+/tag/backup/ /blog/copias-synology-en-cloudflare-r2 301
+/sitemap /sitemap-index.xml 301
+/sitemap/ /sitemap-index.xml 301
+# Hugo-era tag URLs: /tags/<tag>/ is now /tag/<tag>.
+/tags/* /tag/:splat 301
