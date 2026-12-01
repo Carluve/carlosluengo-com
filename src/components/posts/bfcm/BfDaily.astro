@@ -1,0 +1,57 @@
+---
+/** Daily personal-agent activity, 8–30 Nov 2026: visits peak on Cyber Monday, cart/checkout on Black Friday. */
+import './bfcm.css';
+import { RADAR_URL, RADAR_READ, daily } from '~/data/bfcm-2026';
+
+const BF = 27;
+const CM = 30;
+const W = 600;
+const H = 150;
+const bw = W / daily.length;
+const fmt = (n: number, d = 2) => n.toLocaleString('es-ES', { maximumFractionDigits: d, minimumFractionDigits: d });
+const bf = daily.find((x) => x.day === BF)!;
+const cm = daily.find((x) => x.day === CM)!;
+const drop = Math.round((cm.shopping / bf.shopping - 1) * 100);
+
+function bars(key: 'requests' | 'shopping') {
+  const max = Math.max(...daily.map((x) => x[key]));
+  return daily.map((x, i) => {
+    const h = ((H - 26) * x[key]) / max;
+    return { x: i * bw + 1.5, y: H - 16 - h, w: bw - 3, h, hot: x.day === BF || x.day === CM, day: x.day, v: x[key] };
+  });
+}
+const charts = [
+  { key: 'requests' as const, title: 'Todas las peticiones de agentes', note: `Máximo el Cyber Monday: ${fmt(cm.requests)} veces la media de octubre.` },
+  { key: 'shopping' as const, title: 'Peticiones a carrito, pago y compra', note: `Máximo el Black Friday. El Cyber Monday, un ${Math.abs(drop)} % menos.` },
+];
+---
+
+<div class="bf not-prose">
+  <p class="bf__eyebrow">Actividad diaria de los agentes personales, 8–30 de noviembre</p>
+  <p class="bf__title">El escaparate fue el lunes; la caja, el viernes</p>
+  {
+    charts.map((c) => (
+      <figure style="margin-top:1rem">
+        <figcaption class="bf__sub" style="font-weight:600;color:var(--aw-color-text-heading)">{c.title}</figcaption>
+        <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label={`${c.title}. ${c.note}`}>
+          {bars(c.key).map((b) => (
+            <>
+              <rect x={b.x} y={b.y} width={b.w} height={b.h} rx="2" fill={b.hot ? 'var(--bf-gemini)' : 'var(--bf-muted-bar)'}>
+                <title>{`${b.day} nov: ${fmt(b.v, c.key === 'shopping' ? 4 : 2)}`}</title>
+              </rect>
+              {[8, 15, 22, 27, 30].includes(b.day) && (
+                <text x={b.x + b.w / 2} y={H - 3} text-anchor="middle" font-size="11" fill="currentColor" opacity="0.6">
+                  {b.day}
+                </text>
+              )}
+            </>
+          ))}
+        </svg>
+        <p class="bf__sub">{c.note}</p>
+      </figure>
+    ))
+  }
+  <p class="bf__source">
+    Las dos series están en «veces la media diaria de todas las peticiones de agentes del 1 al 7 de octubre». Fuente: <a href={RADAR_URL} target="_blank" rel="noopener">Cloudflare Radar</a>, lectura del {RADAR_READ}.
+  </p>
+</div>

@@ -1,10 +1,10 @@
 ---
 publishDate: 2026-11-28T11:00:00Z
-updateDate: 2026-11-29T13:00:00Z
+updateDate: 2026-12-01T07:00:00Z
 draft: false
 image: 'media:blog/black-friday-2026-agentes-ia/portada.png'
 title: 'Black Friday 2026: el primer fin de semana de los agentes que compran'
-excerpt: 'Los datos de Cloudflare Radar con el Black Friday dentro, las cifras reales de Adobe y lo que ha hecho Meta con Muse y Walmart: las peticiones de agentes personales a páginas de carrito y pago crecen un 540 %, aunque esos agentes todavía generan solo 1 de cada 2.000 peticiones. Qué ha pasado, cómo leer las cifras sin exagerar y qué tiene que hacer el retail ya.'
+excerpt: 'Los datos de Cloudflare Radar con el Black Friday y el Cyber Monday dentro, las cifras reales de Adobe y lo que ha hecho Meta con Muse y Walmart: las peticiones de agentes personales a páginas de carrito y pago crecen un 507 %, aunque esos agentes todavía generan solo 1 de cada 2.000 peticiones. Qué ha pasado, cómo leer las cifras sin exagerar y qué tiene que hacer el retail ya.'
 category: 'IA'
 tags:
   - 'ia'
@@ -25,8 +25,9 @@ import BfGeo from '~/components/posts/bfcm/BfGeo.astro';
 import BfOrders from '~/components/posts/bfcm/BfOrders.astro';
 import BfTimeline from '~/components/posts/bfcm/BfTimeline.astro';
 import BfChecklist from '~/components/posts/bfcm/BfChecklist.astro';
+import BfDaily from '~/components/posts/bfcm/BfDaily.astro';
 
-> **Actualizado el 29 de noviembre de 2026** con el Black Friday ya dentro de la ventana de Cloudflare Radar y las cifras reales de Adobe. Radar es un panel en vivo que compara los últimos siete días con la primera semana de octubre y se actualiza cada hora; uso la lectura del domingo 29 a las 11:30 UTC, que cubre Acción de Gracias, el Black Friday y el sábado, pero todavía no el Cyber Monday. La primera versión, del sábado 28, usaba la lectura de ese día: las cifras apenas se han movido.
+> **Actualizado el 1 de diciembre de 2026** con el Cyber Monday ya dentro de la ventana de Cloudflare Radar. Radar es un panel en vivo que compara los últimos siete días con la primera semana de octubre y se actualiza cada hora; uso la lectura del martes 1 a las 06:30 UTC, que cubre del 24 al 30 de noviembre: Acción de Gracias, el Black Friday y el Cyber Monday. Las versiones anteriores, del 28 y el 29 de noviembre, no incluían el lunes; las cifras que cambian están explicadas más abajo.
 
 Este Black Friday ha sido el primero en el que una parte medible de las compras no la ha hecho una persona delante de una web, sino un agente de IA que actúa en su nombre: busca, compara, llena el carrito y paga. Dos hechos lo resumen. Cloudflare ha publicado la primera medición abierta de esos agentes en su red, y Walmart ha dejado que Muse, el agente de Meta, compre sus ofertas.
 
@@ -38,23 +39,31 @@ El 25 de noviembre, Cloudflare Radar publicó un panel especial sobre el Black F
 
 Cinco lecturas:
 
-- **La cuota crece un 172 %:** pasa del 0,02 % al 0,05 % de todas las peticiones que ve Cloudflare, humanas y de bots.
-- **El tráfico total de esos agentes crece un 195 %,** y **las peticiones a páginas de carrito, pago y compra, un 540 %.** Los agentes no solo navegan más: llegan mucho más al carrito y al pago, y eso crece más deprisa que su tráfico.
-- **El 98,33 % de sus peticiones pasa** sin bloqueo ni desafío, casi dos puntos más que a primeros de octubre (96,62 %). Las webs, en general, les están abriendo la puerta. Radar avisa de que el 1,67 % bloqueado o con desafío no implica mala intención.
-- **El Black Friday fue el día de más actividad de la semana,** tanto en tráfico de agentes como en peticiones de compra, según la serie diaria de Radar.
+- **La cuota crece un 177 %:** pasa del 0,02 % al 0,05 % de todas las peticiones que ve Cloudflare, humanas y de bots.
+- **El tráfico total de esos agentes crece un 205 %,** y **las peticiones a páginas de carrito, pago y compra, un 507 %.** Los agentes no solo navegan más: llegan mucho más al carrito y al pago, y eso crece más deprisa que su tráfico.
+- **El 98,13 % de sus peticiones pasa** sin bloqueo ni desafío, un punto y medio más que a primeros de octubre (96,62 %). Las webs, en general, les están abriendo la puerta. Radar avisa de que el 1,87 % bloqueado o con desafío no implica mala intención.
+- **El Cyber Monday batió el récord de tráfico, pero la caja fue el viernes.** El lunes 30 los agentes hicieron 3,36 veces las peticiones de un día medio de octubre, su máximo; sin embargo, sus peticiones a carrito, pago y compra tocaron techo el Black Friday y el lunes fueron un 32 % menos.
 - **Todo esto es todavía pequeño.** Conviene decirlo antes que nada.
 
 <BfWaffle />
 
-Un +172 % sobre el 0,02 % sigue siendo una porción mínima del tráfico: **una petición de cada 2.000**. Lo relevante no es el tamaño, sino la pendiente. Y la pendiente se concentra en dos nombres.
+Un +177 % sobre el 0,02 % sigue siendo una porción mínima del tráfico: **una petición de cada 2.000**. Lo relevante no es el tamaño, sino la pendiente. Y la pendiente se concentra en dos nombres.
 
 <BfGrowth />
 
-**Muse**, de Meta, multiplica su tráfico por seis (+518 %) y sus peticiones de compra por diez (+941 %). **Gemini Tasks**, de Google, le sigue de cerca (+437 % y +704 %). **dots**, de OpenAI, crece poco en tráfico (+9 %) pero más del doble en compras (+136 %). El tercer dato es casi más interesante que los dos primeros: Radar no puede contar a **Claude Duet** ni a **Instinct** porque no identifican sus peticiones de forma segura. Eso no significa que no tengan tráfico, sino que, para la red, no se distinguen del resto. Volveré sobre esto, porque es el centro del problema.
+**Muse**, de Meta, multiplica su tráfico por más de seis (+543 %) y sus peticiones de compra casi por diez (+886 %). **Gemini Tasks**, de Google, le sigue (+458 % y +571 %). **dots**, de OpenAI, crece poco en tráfico (+11 %) pero más del doble en compras (+126 %). El tercer dato es casi más interesante que los dos primeros: Radar no puede contar a **Claude Duet** ni a **Instinct** porque no identifican sus peticiones de forma segura. Eso no significa que no tengan tráfico, sino que, para la red, no se distinguen del resto. Volveré sobre esto, porque es el centro del problema.
+
+## El giro del Cyber Monday
+
+Con el lunes ya dentro, la serie diaria de Radar cuenta algo que no esperaba. El **Cyber Monday** fue el día con más tráfico de agentes de todo noviembre, 3,36 veces un día medio de octubre. Pero donde de verdad pasaron por caja fue el **Black Friday**: ese viernes marcaron el máximo de peticiones a carrito, pago y compra, y el lunes hicieron un 32 % menos.
+
+<BfDaily />
+
+Mi lectura: los agentes miran como nosotros, pero no compran como nosotros. El lunes comparan y buscan; la decisión ya la habían tomado el viernes. Para una tienda, eso significa que la ventana en la que un agente compra puede no coincidir con la de las personas.
 
 <BfGeo />
 
-Por ahora es un fenómeno estadounidense: el **75,3 %** de las peticiones de agentes personales sale de EE. UU. y, allí, Muse genera el **69,3 %**. El Reino Unido, donde Muse llegó el 23 de noviembre, ya es quinto con el **1,09 %**. España aparece en el puesto 20 con el **0,26 %**, y aquí casi todo lo hace dots, de OpenAI (73,5 %), frente a Muse (26,5 %). Meta no ha anunciado Muse en España, así que es lógico que el dato sea bajo. Que la ola llegue tarde no quiere decir que no vaya a llegar.
+Por ahora es un fenómeno estadounidense: el **75,15 %** de las peticiones de agentes personales sale de EE. UU. y, allí, Muse genera el **69,86 %**. El Reino Unido, donde Muse llegó el 23 de noviembre, es quinto con el **1,14 %**. España aparece en el puesto 20 con el **0,26 %**, y aquí casi todo lo hace dots, de OpenAI (73,97 %), frente a Muse (26,03 %). Meta no ha anunciado Muse en España, así que es lógico que el dato sea bajo. Que la ola llegue tarde no quiere decir que no vaya a llegar.
 
 ## Qué ha hecho Meta con Muse
 
@@ -102,13 +111,13 @@ Tres ideas para quien decide:
 ## Cómo leer estas cifras
 
 - **Son métricas distintas.** Cloudflare mide **peticiones HTTP**, Forter mide **pedidos** y Adobe mide **visitas y gasto**. Que todas apunten a que Muse lidera es una coincidencia de dirección, no la misma medida.
-- **Radar es un panel en vivo.** Las cifras cambian cada hora con una ventana móvil de siete días frente al 1–7 de octubre. Aquí uso la lectura del 29 de noviembre a las 11:30 UTC, que todavía no incluye el Cyber Monday.
-- **El gasto ya tiene cifra real.** Según [Adobe](https://business.adobe.com/resources/holiday-shopping-report.html), el gasto online en EE. UU. del Black Friday fue de **13.100 millones de dólares (+11,1 %)**, por encima de los 12.900 millones que preveía. El tráfico que llega a las tiendas desde servicios de IA creció un **163 %** en Acción de Gracias (preveía un 159 %). Para el Black Friday, [Reuters](https://www.ntd.com/black-friday-online-spend-rises-11-percent-to-a-new-high-of-13-1-billion_1188008.html) recoge que ese tráfico convirtió un **68 % mejor** que el resto. El Cyber Monday sigue siendo una previsión: 15.100 millones (+6,2 %).
+- **Radar es un panel en vivo.** Las cifras cambian cada hora con una ventana móvil de siete días frente al 1–7 de octubre. Aquí uso la lectura del 1 de diciembre a las 06:30 UTC (24–30 de noviembre). Al entrar el Cyber Monday y salir el 22 y el 23, las visitas suben (de +195 % a +205 %) y las peticiones de compra bajan (de +540 % a +507 %): el lunes los agentes miraron más y compraron menos.
+- **El gasto ya tiene cifra real.** Según [Adobe](https://business.adobe.com/resources/holiday-shopping-report.html), el gasto online en EE. UU. del Black Friday fue de **13.100 millones de dólares (+11,1 %)**, por encima de los 12.900 millones que preveía. El tráfico que llega a las tiendas desde servicios de IA creció un **163 %** en Acción de Gracias (preveía un 159 %). Para el Black Friday, [Reuters](https://www.ntd.com/black-friday-online-spend-rises-11-percent-to-a-new-high-of-13-1-billion_1188008.html) recoge que ese tráfico convirtió un **68 % mejor** que el resto. Del Cyber Monday, a primera hora del 1 de diciembre Adobe solo tiene publicada su previsión: 15.100 millones (+6,2 %). La añadiré cuando publique la cifra real.
 - **Las cifras de Forter llegan a través de medios** (CNBC y MLQ.ai). No las he podido contrastar en la web de Forter.
 
 ## Fuentes
 
-- [Cloudflare Radar: Black Friday / Cyber Monday 2026](https://radar.cloudflare.com/bfcm/2026), consultado el 28 y el 29 de noviembre de 2026.
+- [Cloudflare Radar: Black Friday / Cyber Monday 2026](https://radar.cloudflare.com/bfcm/2026), consultado el 28 y el 29 de noviembre y el 1 de diciembre de 2026.
 - [See the agents, set the terms: New visibility and control for personal agents](https://blog.cloudflare.com/personal-agents-visibility-control/), blog de Cloudflare, 4 de noviembre de 2026.
 - [Agents aren't humans (but they kinda are)](https://blog.cloudflare.com/trusted-agent-delegation/), blog de Cloudflare, 5 de noviembre de 2026.
 - [Get your storefront ready for AI shopping agents](https://developers.cloudflare.com/use-cases/solutions/prepare-storefront-for-ai-agents/), documentación de Cloudflare.
