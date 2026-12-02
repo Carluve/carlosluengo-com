@@ -9992,6 +9992,43 @@
     },
     "og": "blog/navigating-apcs-guide/papersv2_2025-2cbed2674e-og.jpg"
   },
+  "blog/novedades-cloudflare-noviembre-2026/portada.png": {
+    "type": "image",
+    "hash": "d4ceb02027",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/novedades-cloudflare-noviembre-2026/portada-d4ceb02027-480.avif"
+        ],
+        [
+          960,
+          "blog/novedades-cloudflare-noviembre-2026/portada-d4ceb02027-960.avif"
+        ],
+        [
+          1440,
+          "blog/novedades-cloudflare-noviembre-2026/portada-d4ceb02027-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/novedades-cloudflare-noviembre-2026/portada-d4ceb02027-480.webp"
+        ],
+        [
+          960,
+          "blog/novedades-cloudflare-noviembre-2026/portada-d4ceb02027-960.webp"
+        ],
+        [
+          1440,
+          "blog/novedades-cloudflare-noviembre-2026/portada-d4ceb02027-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/novedades-cloudflare-noviembre-2026/portada-d4ceb02027-og.jpg"
+  },
   "blog/opencode-con-cloudflare-ai-gateway/opencode-cloudflare-provider-picker.png": {
     "type": "image",
     "hash": "d6cc1948ef",
