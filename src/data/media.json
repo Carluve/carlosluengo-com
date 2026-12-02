@@ -723,6 +723,546 @@
     },
     "og": "blog/ai-education-observatory/manus_v2-511f64e0e4-og.jpg"
   },
+  "blog/arquitectura-agentes/arquitectura.svg": {
+    "type": "svg",
+    "hash": "753ea8febf",
+    "src": "blog/arquitectura-agentes/arquitectura-753ea8febf.svg",
+    "contentType": "image/svg+xml",
+    "width": 1268,
+    "height": 512
+  },
+  "blog/arquitectura-agentes/portada.png": {
+    "type": "image",
+    "hash": "c0b121959e",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-agentes/portada-c0b121959e-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-agentes/portada-c0b121959e-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-agentes/portada-c0b121959e-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-agentes/portada-c0b121959e-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-agentes/portada-c0b121959e-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-agentes/portada-c0b121959e-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-agentes/portada-c0b121959e-og.jpg"
+  },
+  "blog/arquitectura-api-movil/arquitectura.svg": {
+    "type": "svg",
+    "hash": "b1f5393c0a",
+    "src": "blog/arquitectura-api-movil/arquitectura-b1f5393c0a.svg",
+    "contentType": "image/svg+xml",
+    "width": 1268,
+    "height": 396
+  },
+  "blog/arquitectura-api-movil/portada.png": {
+    "type": "image",
+    "hash": "91b0fc64c3",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-api-movil/portada-91b0fc64c3-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-api-movil/portada-91b0fc64c3-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-api-movil/portada-91b0fc64c3-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-api-movil/portada-91b0fc64c3-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-api-movil/portada-91b0fc64c3-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-api-movil/portada-91b0fc64c3-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-api-movil/portada-91b0fc64c3-og.jpg"
+  },
+  "blog/arquitectura-cms-emdash/arquitectura.svg": {
+    "type": "svg",
+    "hash": "440e7bee7b",
+    "src": "blog/arquitectura-cms-emdash/arquitectura-440e7bee7b.svg",
+    "contentType": "image/svg+xml",
+    "width": 1018,
+    "height": 396
+  },
+  "blog/arquitectura-cms-emdash/portada.png": {
+    "type": "image",
+    "hash": "a57918275a",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-cms-emdash/portada-a57918275a-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-cms-emdash/portada-a57918275a-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-cms-emdash/portada-a57918275a-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-cms-emdash/portada-a57918275a-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-cms-emdash/portada-a57918275a-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-cms-emdash/portada-a57918275a-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-cms-emdash/portada-a57918275a-og.jpg"
+  },
+  "blog/arquitectura-contenido-usuarios/arquitectura.svg": {
+    "type": "svg",
+    "hash": "88bbff2ef8",
+    "src": "blog/arquitectura-contenido-usuarios/arquitectura-88bbff2ef8.svg",
+    "contentType": "image/svg+xml",
+    "width": 1268,
+    "height": 396
+  },
+  "blog/arquitectura-contenido-usuarios/portada.png": {
+    "type": "image",
+    "hash": "27102d4a56",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-contenido-usuarios/portada-27102d4a56-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-contenido-usuarios/portada-27102d4a56-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-contenido-usuarios/portada-27102d4a56-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-contenido-usuarios/portada-27102d4a56-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-contenido-usuarios/portada-27102d4a56-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-contenido-usuarios/portada-27102d4a56-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-contenido-usuarios/portada-27102d4a56-og.jpg"
+  },
+  "blog/arquitectura-rag/arquitectura.svg": {
+    "type": "svg",
+    "hash": "e2cc8f8b7a",
+    "src": "blog/arquitectura-rag/arquitectura-e2cc8f8b7a.svg",
+    "contentType": "image/svg+xml",
+    "width": 1018,
+    "height": 396
+  },
+  "blog/arquitectura-rag/portada.png": {
+    "type": "image",
+    "hash": "b4fb4644e1",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-rag/portada-b4fb4644e1-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-rag/portada-b4fb4644e1-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-rag/portada-b4fb4644e1-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-rag/portada-b4fb4644e1-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-rag/portada-b4fb4644e1-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-rag/portada-b4fb4644e1-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-rag/portada-b4fb4644e1-og.jpg"
+  },
+  "blog/arquitectura-saas-fullstack/arquitectura.svg": {
+    "type": "svg",
+    "hash": "fcbd58f2d0",
+    "src": "blog/arquitectura-saas-fullstack/arquitectura-fcbd58f2d0.svg",
+    "contentType": "image/svg+xml",
+    "width": 1018,
+    "height": 512
+  },
+  "blog/arquitectura-saas-fullstack/portada.png": {
+    "type": "image",
+    "hash": "2e2a257805",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-saas-fullstack/portada-2e2a257805-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-saas-fullstack/portada-2e2a257805-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-saas-fullstack/portada-2e2a257805-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-saas-fullstack/portada-2e2a257805-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-saas-fullstack/portada-2e2a257805-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-saas-fullstack/portada-2e2a257805-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-saas-fullstack/portada-2e2a257805-og.jpg"
+  },
+  "blog/arquitectura-saas-multiinquilino/arquitectura.svg": {
+    "type": "svg",
+    "hash": "c16f5d646e",
+    "src": "blog/arquitectura-saas-multiinquilino/arquitectura-c16f5d646e.svg",
+    "contentType": "image/svg+xml",
+    "width": 1018,
+    "height": 512
+  },
+  "blog/arquitectura-saas-multiinquilino/portada.png": {
+    "type": "image",
+    "hash": "fd8af910c6",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-saas-multiinquilino/portada-fd8af910c6-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-saas-multiinquilino/portada-fd8af910c6-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-saas-multiinquilino/portada-fd8af910c6-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-saas-multiinquilino/portada-fd8af910c6-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-saas-multiinquilino/portada-fd8af910c6-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-saas-multiinquilino/portada-fd8af910c6-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-saas-multiinquilino/portada-fd8af910c6-og.jpg"
+  },
+  "blog/arquitectura-tiempo-real/arquitectura.svg": {
+    "type": "svg",
+    "hash": "c9cecde881",
+    "src": "blog/arquitectura-tiempo-real/arquitectura-c9cecde881.svg",
+    "contentType": "image/svg+xml",
+    "width": 1018,
+    "height": 396
+  },
+  "blog/arquitectura-tiempo-real/portada.png": {
+    "type": "image",
+    "hash": "496e5bfeb9",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-tiempo-real/portada-496e5bfeb9-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-tiempo-real/portada-496e5bfeb9-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-tiempo-real/portada-496e5bfeb9-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-tiempo-real/portada-496e5bfeb9-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-tiempo-real/portada-496e5bfeb9-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-tiempo-real/portada-496e5bfeb9-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-tiempo-real/portada-496e5bfeb9-og.jpg"
+  },
+  "blog/arquitectura-web-estatica/arquitectura.svg": {
+    "type": "svg",
+    "hash": "50c2704439",
+    "src": "blog/arquitectura-web-estatica/arquitectura-50c2704439.svg",
+    "contentType": "image/svg+xml",
+    "width": 1018,
+    "height": 396
+  },
+  "blog/arquitectura-web-estatica/portada.png": {
+    "type": "image",
+    "hash": "1598db9528",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-web-estatica/portada-1598db9528-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-web-estatica/portada-1598db9528-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-web-estatica/portada-1598db9528-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-web-estatica/portada-1598db9528-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-web-estatica/portada-1598db9528-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-web-estatica/portada-1598db9528-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-web-estatica/portada-1598db9528-og.jpg"
+  },
+  "blog/arquitectura-web-formularios/arquitectura.svg": {
+    "type": "svg",
+    "hash": "ce29b28501",
+    "src": "blog/arquitectura-web-formularios/arquitectura-ce29b28501.svg",
+    "contentType": "image/svg+xml",
+    "width": 1268,
+    "height": 396
+  },
+  "blog/arquitectura-web-formularios/portada.png": {
+    "type": "image",
+    "hash": "e79f4deed7",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-web-formularios/portada-e79f4deed7-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-web-formularios/portada-e79f4deed7-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-web-formularios/portada-e79f4deed7-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-web-formularios/portada-e79f4deed7-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-web-formularios/portada-e79f4deed7-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-web-formularios/portada-e79f4deed7-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-web-formularios/portada-e79f4deed7-og.jpg"
+  },
+  "blog/arquitectura-wordpress/arquitectura.svg": {
+    "type": "svg",
+    "hash": "baa5ef73a2",
+    "src": "blog/arquitectura-wordpress/arquitectura-baa5ef73a2.svg",
+    "contentType": "image/svg+xml",
+    "width": 1018,
+    "height": 396
+  },
+  "blog/arquitectura-wordpress/portada.png": {
+    "type": "image",
+    "hash": "5e568a97e4",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-wordpress/portada-5e568a97e4-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-wordpress/portada-5e568a97e4-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-wordpress/portada-5e568a97e4-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-wordpress/portada-5e568a97e4-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-wordpress/portada-5e568a97e4-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-wordpress/portada-5e568a97e4-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-wordpress/portada-5e568a97e4-og.jpg"
+  },
+  "blog/arquitectura-zero-trust/arquitectura.svg": {
+    "type": "svg",
+    "hash": "ac7c501bea",
+    "src": "blog/arquitectura-zero-trust/arquitectura-ac7c501bea.svg",
+    "contentType": "image/svg+xml",
+    "width": 1268,
+    "height": 396
+  },
+  "blog/arquitectura-zero-trust/portada.png": {
+    "type": "image",
+    "hash": "893a338077",
+    "width": 1440,
+    "height": 900,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/arquitectura-zero-trust/portada-893a338077-480.avif"
+        ],
+        [
+          960,
+          "blog/arquitectura-zero-trust/portada-893a338077-960.avif"
+        ],
+        [
+          1440,
+          "blog/arquitectura-zero-trust/portada-893a338077-1440.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/arquitectura-zero-trust/portada-893a338077-480.webp"
+        ],
+        [
+          960,
+          "blog/arquitectura-zero-trust/portada-893a338077-960.webp"
+        ],
+        [
+          1440,
+          "blog/arquitectura-zero-trust/portada-893a338077-1440.webp"
+        ]
+      ]
+    },
+    "og": "blog/arquitectura-zero-trust/portada-893a338077-og.jpg"
+  },
   "blog/bbva-chatgpt-enterprise-journey/202505_BBVAsjourney.png": {
     "type": "image",
     "hash": "3c54010a73",
