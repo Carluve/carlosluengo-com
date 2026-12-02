@@ -296,6 +296,14 @@ Iguales en los dos planes:
 - El límite de conexiones es blando (Hyperdrive puede pasarse para no perder disponibilidad) y se puede bajar hasta 5. Solo limita las conexiones al origen, no los clientes de tus Workers.
 - Sin coste por transferencia.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-hyperdrive-raised-limits/): En Workers Paid se pasa de 25 a 100 configuraciones por cuenta y de 100 a 1.500 conexiones al origen por configuración.
+- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-hyperdrive-planetscale-startup-program/): los clientes del Startup Program pueden crear bases de datos PlanetScale (Postgres y MySQL) desde Cloudflare, con créditos según el nivel.
+- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-hyperdrive-vpc-custom-ca-mtls/): Hyperdrive conecta con bases de datos privadas por Workers VPC usando una CA propia y mTLS, incluido Amazon RDS.
+
 ## Documentación oficial
 
 - [Hyperdrive](https://developers.cloudflare.com/hyperdrive/) y [primeros pasos](https://developers.cloudflare.com/hyperdrive/get-started/)
@@ -309,7 +317,7 @@ Iguales en los dos planes:
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Containers y Sandboxes: contenedores junto a tus Workers.
+**Siguiente en la serie:** [Containers y Sandboxes: contenedores junto a tus Workers](/blog/cloudflare-containers-guia).
 
 ## También te puede interesar
 

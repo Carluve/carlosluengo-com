@@ -269,6 +269,12 @@ Para el envío, el **Activity log** de Email Sending muestra cada mensaje con su
 - Cloudflare recomienda menos de un 2 % de rebotes duros y menos de un 0,1 % de quejas.
 - Abusos: `mailabuse@cloudflare.com`, con las cabeceras completas.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-email-sending-workers-free/): Email Sending funciona en Workers Free para enviar a direcciones verificadas; mandar a cualquier destinatario sigue pidiendo Workers Paid.
+
 ## Documentación oficial
 
 - [Email Service](https://developers.cloudflare.com/email-service/), [precios](https://developers.cloudflare.com/email-service/platform/pricing/) y [límites](https://developers.cloudflare.com/email-service/platform/limits/)
@@ -280,7 +286,7 @@ Para el envío, el **Activity log** de Email Sending muestra cada mensaje con su
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Stream y Realtime: vídeo y comunicación en tiempo real.
+**Siguiente en la serie:** [Stream y Realtime: vídeo y comunicación en tiempo real](/blog/cloudflare-stream-realtime-guia).
 
 ## También te puede interesar
 

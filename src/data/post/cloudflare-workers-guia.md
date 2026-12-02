@@ -284,6 +284,18 @@ Dos errores que conviene reconocer:
 - KV, D1 y R2 tienen precios y límites propios.
 
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-module-registry-default/): los Workers JavaScript con fecha de compatibilidad 2026-11-17 o posterior usan el nuevo registro de módulos por defecto; los de Python siguen con el anterior.
+- [2-nov](https://developers.cloudflare.com/changelog/post/2026-11-02-request-signal-default/): `request.signal` avisa por defecto cuando el cliente se desconecta, para los Workers con fecha de compatibilidad 2026-11-17 o posterior; ya no hace falta el flag `enable_request_signal`.
+- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-rate-limit-weighted-requests/): el binding de Rate Limiting acepta un `delta` en `limit()`, para que una operación cara consuma más unidades del mismo límite.
+- [10-nov](https://developers.cloudflare.com/changelog/post/2026-11-10-user-scoped-github-repositories/): Workers Builds y Pages muestran los repositorios según tu propia cuenta de GitHub.
+- [17-nov](https://developers.cloudflare.com/changelog/post/2026-11-17-release-candidate/): `cf` 1.0.0-rc.1, la release candidate de la nueva CLI: `create`, `develop`, `build` y `deploy` ya son estables.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-inbound-tcp/): TCP de entrada a Workers (a través de Spectrum) y gRPC bidireccional en Containers, en beta pública; en Pro, Business y Enterprise con Spectrum Enterprise.
+- [23-nov](https://developers.cloudflare.com/changelog/post/2026-11-23-previews-profiling/): perfiles de CPU y memoria en las previsualizaciones: ves lo que cuesta un pull request antes de fusionarlo.
+
 ## Documentación oficial
 
 - [Cómo funcionan los Workers](https://developers.cloudflare.com/workers/reference/how-workers-works/) y [primeros pasos con la CLI](https://developers.cloudflare.com/workers/get-started/guide/)
@@ -299,7 +311,7 @@ Dos errores que conviene reconocer:
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** R2: almacenamiento de objetos sin costes de salida.
+**Siguiente en la serie:** [R2: almacenamiento de objetos sin costes de salida](/blog/cloudflare-r2-guia).
 
 ## También te puede interesar
 

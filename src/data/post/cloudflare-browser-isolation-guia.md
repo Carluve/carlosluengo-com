@@ -229,7 +229,7 @@ En los registros:
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** CASB: postura de seguridad de las aplicaciones SaaS.
+**Siguiente en la serie:** [CASB: postura de seguridad de las aplicaciones SaaS](/blog/cloudflare-casb-guia).
 
 ## También te puede interesar
 

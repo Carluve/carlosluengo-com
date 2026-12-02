@@ -277,7 +277,7 @@ Con 10.000 operaciones diarias, el plan Free da para unos 3.300 mensajes al día
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Workflows: procesos duraderos paso a paso.
+**Siguiente en la serie:** [Workflows: procesos duraderos paso a paso](/blog/cloudflare-workflows-guia).
 
 ## También te puede interesar
 

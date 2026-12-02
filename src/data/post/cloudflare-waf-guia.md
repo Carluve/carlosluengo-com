@@ -183,6 +183,15 @@ En las últimas 24 horas, esta zona Free recibió 6.530 peticiones y Cloudflare 
 - **Payload logging** (ver qué parte de la petición disparó una regla, cifrado con tu clave) es de Enterprise.
 - Las **IP Access rules**, **Zone Lockdown** y **User Agent Blocking** siguen existiendo, pero Cloudflare recomienda hacer lo mismo con reglas personalizadas. Bloquear por país con IP Access rules es solo de Enterprise; con una regla personalizada lo puedes hacer en cualquier plan.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-ai-security-for-apps-terraform/): AI Security for Apps se gestiona con Terraform (proveedor 5.29.0).
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-custom-rules-payload-logging/): el payload logging llega a las reglas personalizadas del WAF, para clientes Enterprise.
+- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-emergency-waf-release/): publicaciones de emergencia del WAF del 18 al 24 de noviembre para Java4Shell, phpAfterShell y ruby2shell, entre otras.
+- [24-nov](https://developers.cloudflare.com/changelog/post/scheduled-waf-release/): el WAF anuncia los cambios programados de reglas gestionadas para el 1 de diciembre.
+
 ## Documentación oficial
 
 - [WAF: visión general y disponibilidad por plan](https://developers.cloudflare.com/waf/)
@@ -197,7 +206,7 @@ En las últimas 24 horas, esta zona Free recibió 6.530 peticiones y Cloudflare 
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Turnstile, el CAPTCHA sin CAPTCHA, del widget a la verificación en el servidor.
+**Siguiente en la serie:** [Turnstile, el CAPTCHA sin CAPTCHA, del widget a la verificación en el servidor](/blog/cloudflare-turnstile-guia).
 
 ## También te puede interesar
 

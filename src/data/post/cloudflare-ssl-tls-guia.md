@@ -209,7 +209,7 @@ Desde fuera, [SSL Labs](https://www.ssllabs.com/ssltest/) analiza el certificado
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** CDN y caché, con Cache Rules y Tiered Cache.
+**Siguiente en la serie:** [CDN y caché, con Cache Rules y Tiered Cache](/blog/cloudflare-cdn-cache-guia).
 
 ## También te puede interesar
 

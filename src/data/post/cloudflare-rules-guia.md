@@ -278,6 +278,17 @@ Si una regla no salta, usa el **Rules simulator** (beta, en la cuenta). Simula u
 - **Snippets:** 5 ms de ejecución, 2 MB de memoria y 32 KB de código en todos los planes, sin coste extra. Una subpetición que sigue una redirección cuenta doble. Version Management no los soporta.
 - Las **Managed Transforms** no consumen cuota de Transform Rules.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-hash-functions/): Rules añade `sha1()`, `md5()` y `sha512()`.
+- [18-nov](https://developers.cloudflare.com/changelog/post/2026-11-18-cloud-connector-ga/): Cloud Connector pasa a disponibilidad general: enruta peticiones a R2, Amazon S3, Google Cloud Storage, Azure Blob Storage u OCI Object Storage.
+- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-ip-asn-lists-cdn-phases/): las listas de IP y de ASN se pueden usar también en filtros de la respuesta y en más fases de reglas.
+- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-multipart-inspection-fields/): cinco campos nuevos para inspeccionar cuerpos multipart en Rules.
+- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-parsed-response-cookies/): las expresiones de Rules leen las cookies de la respuesta por nombre.
+- [27-nov](https://developers.cloudflare.com/changelog/post/2026-11-27-sigv4-hmac-date-functions/): funciones HMAC, derivación de claves SigV4 y fechas UTC para firmar lecturas de buckets privados de S3 y Google Cloud Storage desde Transform Rules.
+
 ## Documentación oficial
 
 - [Cloudflare Rules](https://developers.cloudflare.com/rules/) y [orden de ejecución](https://developers.cloudflare.com/rules/url-forwarding/#execution-order)
@@ -293,7 +304,7 @@ Si una regla no salta, usa el **Rules simulator** (beta, en la cuenta). Simula u
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Security Center y Brand Protection.
+**Siguiente en la serie:** [Security Center y Brand Protection](/blog/cloudflare-security-center-guia).
 
 ## También te puede interesar
 

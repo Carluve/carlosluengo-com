@@ -226,7 +226,7 @@ Por API, el campo `status` de cada insight vale `active` o `resolved`. Para el W
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** AI Crawl Control y pago por rastreo: decide qué bots de IA leen tu web y cobra por ello.
+**Siguiente en la serie:** [AI Crawl Control y pago por rastreo: decide qué bots de IA leen tu web y cobra por ello](/blog/cloudflare-ai-crawl-control-guia).
 
 ## También te puede interesar
 

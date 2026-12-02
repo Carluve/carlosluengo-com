@@ -279,7 +279,7 @@ Si activaste la *managed transform*, mira la cabecera en las peticiones que **re
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** API Shield: descubrimiento, validación de esquemas y mTLS.
+**Siguiente en la serie:** [API Shield: descubrimiento, validación de esquemas y mTLS](/blog/cloudflare-api-shield-guia).
 
 ## También te puede interesar
 

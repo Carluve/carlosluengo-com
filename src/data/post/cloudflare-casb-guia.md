@@ -265,7 +265,7 @@ Si remedias, la instancia pasa por **Pending**, **Processing**, **Validating** y
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** DLP: protección de datos.
+**Siguiente en la serie:** [DLP: protección de datos](/blog/cloudflare-dlp-guia).
 
 ## También te puede interesar
 

@@ -191,6 +191,12 @@ En Free te queda la analítica general de la zona (peticiones servidas por Cloud
 - **Cache Reserve** guarda una copia persistente en R2 para el contenido que se pide poco: 0,015 $ por GB y mes, 4,50 $ por millón de escrituras y 0,36 $ por millón de lecturas. Solo admite contenido con TTL de al menos 10 horas.
 - **Always Online** sirve copias del Internet Archive si tu origen no responde. El rastreo es cada 30 días en Free, 15 en Pro y 5 en Business y Enterprise.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-range-requests-content-encoding/): las peticiones con rango respetan el `Accept-Encoding` del cliente.
+
 ## Documentación oficial
 
 - [Comportamiento por defecto de la caché](https://developers.cloudflare.com/cache/concepts/default-cache-behavior/) y [valores de cf-cache-status](https://developers.cloudflare.com/cache/concepts/cache-responses/)
@@ -203,7 +209,7 @@ En Free te queda la analítica general de la zona (peticiones servidas por Cloud
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** WAF, con reglas gestionadas y reglas personalizadas.
+**Siguiente en la serie:** [WAF, con reglas gestionadas y reglas personalizadas](/blog/cloudflare-waf-guia).
 
 ## También te puede interesar
 

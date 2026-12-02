@@ -281,6 +281,15 @@ En Pro, **Security › Analytics › Bot analysis** muestra un informe de las ú
 - **Pay per crawl** (cobrar a los crawlers de IA por acceso) sigue en beta privada.
 - **Para que tu bot sea verificado**, se solicita desde el panel de la cuenta (formulario de BotBase) y tiene que identificarse con [Web Bot Auth](https://developers.cloudflare.com/bots/reference/bot-verification/web-bot-auth/) o con validación por IP. El directorio público de bots verificados está en [Cloudflare Radar](https://radar.cloudflare.com/bots/directory).
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-aap-ai-assistant-scope/): Account Abuse Protection muestra qué asistente de IA hace un login o un alta y en nombre de qué cuenta.
+- [4-nov](https://developers.cloudflare.com/changelog/post/2026-11-04-personal-agent-policies/): la política pasa a llamarse AI Crawler and Agent access policies y permite decidir por separado para los agentes personales más usados.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-partitioned-bm-cookie/): la cookie `__cf_bm` lleva el atributo `Partitioned` cuando se puede, para que funcione dentro de iframes de otros sitios.
+- [9-nov](https://developers.cloudflare.com/changelog/post/2026-11-09-radar-bots-directory-botbase/): el directorio de bots de Radar se rediseña sobre BotBase, el catálogo de bots y agentes de Cloudflare.
+
 ## Documentación oficial
 
 - [Soluciones de bots: visión general](https://developers.cloudflare.com/bots/) y [comparativa por plan](https://developers.cloudflare.com/bots/plans/)
@@ -297,7 +306,7 @@ En Pro, **Security › Analytics › Bot analysis** muestra un informe de las ú
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Rate limiting: limitar peticiones sin bloquear a tus usuarios.
+**Siguiente en la serie:** [Rate limiting: limitar peticiones sin bloquear a tus usuarios](/blog/cloudflare-rate-limiting-guia).
 
 ## También te puede interesar
 

@@ -230,7 +230,7 @@ Lo que suele sorprender en la factura:
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** D1: SQLite sin servidor.
+**Siguiente en la serie:** [D1: SQLite sin servidor](/blog/cloudflare-d1-guia).
 
 ## También te puede interesar
 

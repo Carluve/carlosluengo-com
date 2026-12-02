@@ -255,6 +255,14 @@ Sin token, el reproductor no debe cargar; con el de `/api/token`, sí. En una ll
 - **Grabaciones de RealtimeKit:** 100 minutos incluidos y luego 0,010 $/min. La transcripción se factura como Workers AI.
 - **Tokens:** la API `/token` de Stream firma tokens de una hora; para más de 1.000 al día, fírmalos tú con una clave de firma (24 horas como máximo). Los de RealtimeKit valen 100 días por defecto; desde noviembre de 2026 se pueden limitar con `not_before` y `expires_on`.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [10-nov](https://developers.cloudflare.com/changelog/post/2026-11-10-faster-mp4-downloads/): Stream genera las descargas MP4 hasta un 40 % más rápido, sin cambios por tu parte.
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-realtimekit-whiteboard-plugin/): RealtimeKit suma una pizarra colaborativa, cancelación de ruido y tokens con validez configurable.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-ll-hls-b-frame-warning/): Stream avisa si un directo LL-HLS lleva B-frames, la causa más habitual de cortes.
+
 ## Documentación oficial
 
 - [Stream](https://developers.cloudflare.com/stream/), [precios](https://developers.cloudflare.com/stream/pricing/) y [límites (FAQ)](https://developers.cloudflare.com/stream/faq/)
@@ -268,7 +276,7 @@ Sin token, el reproductor no debe cargar; con el de `/api/token`, sí. En una ll
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Observabilidad: logs, trazas y Logpush.
+**Siguiente en la serie:** [Observabilidad: logs, trazas y Logpush](/blog/cloudflare-observabilidad-guia).
 
 ## También te puede interesar
 

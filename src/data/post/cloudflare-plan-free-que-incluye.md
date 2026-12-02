@@ -136,6 +136,14 @@ Lo que cambia respecto a los planes de pago es sobre todo la **retención de log
 
 Mi recomendación: empieza en Free, mide y sube solo lo que se te quede corto. Al ser planes independientes, puedes pagar Workers sin tocar el plan de tus dominios.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-2fa-enrollment-email-verification/): si entras con Apple, GitHub o Google, ya puedes activar el 2FA con un código por correo, sin contraseña de Cloudflare.
+- [24-nov](https://developers.cloudflare.com/changelog/post/2026-11-24-email-sending-workers-free/): Email Sending funciona en Workers Free para enviar a direcciones verificadas; mandar a cualquier destinatario sigue pidiendo Workers Paid.
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/): Search for Agents: un interruptor crea una instancia de AI Search para tu zona y publica un punto de búsqueda para agentes en `/.well-known/search`; disponible para todos los clientes, Free incluido con límites.
+
 ## Documentación oficial
 
 - [Límites de Workers](https://developers.cloudflare.com/workers/platform/limits/) y [precios de Workers (KV, D1, R2, Workflows)](https://developers.cloudflare.com/workers/platform/pricing/)

@@ -208,7 +208,7 @@ Un aviso de seguridad: cualquiera con rol de Super Admin o Administrator en la c
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Zaraz y Web Analytics, analítica sin cookies y etiquetas de terceros en el borde.
+**Siguiente en la serie:** [Zaraz y Web Analytics, analítica sin cookies y etiquetas de terceros en el borde](/blog/cloudflare-zaraz-web-analytics-guia).
 
 ## También te puede interesar
 

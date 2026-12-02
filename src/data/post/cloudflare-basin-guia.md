@@ -274,6 +274,12 @@ Para consultas rápidas y baratas: filtra por tiempo, nombra las columnas, usa `
 - Las consultas que fallan no se cobran.
 - Ejemplo oficial: entran 500 GB, llegan 300 GB a Iceberg. Pipelines cuesta 33 $, más 0,15 $ de catálogo y consultas, sin contar R2.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [25-nov](https://developers.cloudflare.com/changelog/post/2026-11-25-update-sink-credentials-and-pipelines/): Basin Pipelines: se pueden cambiar las credenciales de un sink sin borrarlo.
+
 ## Documentación oficial
 
 - [Basin: visión general](https://developers.cloudflare.com/basin/) y [guía de primeros pasos](https://developers.cloudflare.com/basin/get-started/guide/)
@@ -286,7 +292,7 @@ Para consultas rápidas y baratas: filtra por tiempo, nombra las columnas, usa `
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Registrar, dominios a precio de coste.
+**Siguiente en la serie:** [Registrar, dominios a precio de coste](/blog/cloudflare-registrar-guia).
 
 ## También te puede interesar
 

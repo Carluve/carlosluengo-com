@@ -208,7 +208,7 @@ Este es el memo de decisión de una página. Cópialo, rellénalo de arriba abaj
 
 Última revisión: 23 de noviembre de 2026.
 
-Siguiente en la serie: El documento de referencia único (próximamente).
+Siguiente en la serie: [El documento de referencia único](/blog/producto-documento-de-referencia-unico).
 
 ## También te puede interesar
 

@@ -229,7 +229,7 @@ Waiting Room es de **Business y Enterprise**. Lo que solo tiene Enterprise con W
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Rules: redirecciones, Transform Rules y Snippets.
+**Siguiente en la serie:** [Rules: redirecciones, Transform Rules y Snippets](/blog/cloudflare-rules-guia).
 
 ## También te puede interesar
 

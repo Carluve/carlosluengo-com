@@ -246,6 +246,16 @@ Si una petición devuelve **429**, has superado un límite. La cabecera `Retry-A
 - En Free, el límite diario se reinicia a las 00:00 UTC. Si acabas de pasar a Paid y sigues viendo el límite de 10 minutos, vuelve a desplegar el Worker.
 - **Solo Enterprise:** dejar pasar Browser Run en tu propia zona con una regla del [WAF](/blog/cloudflare-waf-guia) que use el campo *Bot Detection ID*, porque es un campo de Bot Management.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [3-nov](https://developers.cloudflare.com/changelog/post/2026-11-03-crawl-result-diagnostics/): Browser Run `/crawl` indica el resultado de cada URL y el estado de `robots.txt`.
+- [12-nov](https://developers.cloudflare.com/changelog/post/2026-11-12-kitesurf-open-source/): Kitesurf, el motor de navegador para agentes de Cloudflare, es open source (Apache 2.0) y se puede desplegar en tu cuenta.
+- [13-nov](https://developers.cloudflare.com/changelog/post/2026-11-13-quick-actions-local-dev/): las Quick Actions de Browser Run funcionan en local con `wrangler dev`.
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-snapshot-all-formats/): `/snapshot` devuelve también PDF, enlaces, elementos extraídos y JSON en una sola carga de la página.
+- [20-nov](https://developers.cloudflare.com/changelog/post/2026-11-20-script-endpoint/): `/script` ejecuta automatización de Playwright, Puppeteer o CDP en una sola llamada, sin desplegar un Worker.
+
 ## Documentación oficial
 
 - [Browser Run: visión general](https://developers.cloudflare.com/browser-run/) y [primeros pasos](https://developers.cloudflare.com/browser-run/get-started/)
@@ -258,7 +268,7 @@ Si una petición devuelve **429**, has superado un límite. La cabecera `Retry-A
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Email Routing y Email Service: recibir y enviar correo.
+**Siguiente en la serie:** [Email Routing y Email Service: recibir y enviar correo](/blog/cloudflare-email-guia).
 
 ## También te puede interesar
 

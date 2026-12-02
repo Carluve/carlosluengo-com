@@ -232,7 +232,7 @@ Según la documentación de Cloudflare, **para estos requisitos necesitas Advanc
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Load Balancing: conmutación por error entre orígenes.
+**Siguiente en la serie:** [Load Balancing: conmutación por error entre orígenes](/blog/cloudflare-load-balancing-guia).
 
 ## También te puede interesar
 

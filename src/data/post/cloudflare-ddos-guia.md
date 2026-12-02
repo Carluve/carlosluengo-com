@@ -233,7 +233,7 @@ La protección DDoS no tiene coste extra ni tope de tráfico mitigado en ningún
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** bots, con Bot Fight Mode y Super Bot Fight Mode.
+**Siguiente en la serie:** [bots, con Bot Fight Mode y Super Bot Fight Mode](/blog/cloudflare-bots-guia).
 
 ## También te puede interesar
 

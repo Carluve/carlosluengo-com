@@ -205,6 +205,12 @@ Los certificados se revocan desde **Client Certificates**. Revocar uno libera su
 - **Secuencias:** hasta nueve operaciones por secuencia en Sequence Analytics.
 - Con Enterprise puedes probar API Shield en preview, sin contrato.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [11-nov](https://developers.cloudflare.com/changelog/post/2026-11-11-web-assets-metric-views/): API Shield: vistas por tráfico, errores, latencia, tamaño y seguridad en Web Assets › Operations.
+
 ## Documentación oficial
 
 - [API Shield: visión general y disponibilidad](https://developers.cloudflare.com/api-shield/) y [límites por plan](https://developers.cloudflare.com/api-shield/plans/)
@@ -220,7 +226,7 @@ Los certificados se revocan desde **Client Certificates**. Revocar uno libera su
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** seguridad del lado del cliente y PCI DSS 4.0.
+**Siguiente en la serie:** [seguridad del lado del cliente y PCI DSS 4.0](/blog/cloudflare-seguridad-cliente-guia).
 
 ## También te puede interesar
 

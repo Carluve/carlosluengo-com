@@ -285,6 +285,12 @@ Precio en Workers Paid, facturado cada 10 ms con la instancia en marcha:
 - Se suma el uso del Worker y del Durable Object.
 - Desde el 1 de diciembre de 2026, los logs se facturan con los precios de Cloudflare Observability.
 
+## Novedades de noviembre de 2026
+
+Cambios de noviembre que esta guía aún no recogía, según el [changelog de Cloudflare](https://developers.cloudflare.com/changelog/):
+
+- [19-nov](https://developers.cloudflare.com/changelog/post/2026-11-19-inbound-tcp/): TCP de entrada a Workers (a través de Spectrum) y gRPC bidireccional en Containers, en beta pública; en Pro, Business y Enterprise con Spectrum Enterprise.
+
 ## Documentación oficial
 
 - [Containers](https://developers.cloudflare.com/containers/), [ciclo de vida](https://developers.cloudflare.com/containers/concepts/architecture/) y [API del Durable Object](https://developers.cloudflare.com/containers/api/durable-object-container/)
@@ -296,7 +302,7 @@ Precio en Workers Paid, facturado cada 10 ms con la instancia en marcha:
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** Browser Run: navegadores sin interfaz en el borde.
+**Siguiente en la serie:** [Browser Run: navegadores sin interfaz en el borde](/blog/cloudflare-browser-run-guia).
 
 ## También te puede interesar
 

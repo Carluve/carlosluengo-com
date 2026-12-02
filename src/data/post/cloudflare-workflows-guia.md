@@ -296,7 +296,7 @@ Las métricas están en la página de cada Workflow y en el dataset `workflowsAd
 
 Última revisión con la documentación oficial: 22 de noviembre de 2026.
 
-**Siguiente en la serie:** Hyperdrive: tu base de datos de siempre, más rápida.
+**Siguiente en la serie:** [Hyperdrive: tu base de datos de siempre, más rápida](/blog/cloudflare-hyperdrive-guia).
 
 ## También te puede interesar
 

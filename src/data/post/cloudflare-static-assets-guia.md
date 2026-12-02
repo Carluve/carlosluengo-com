@@ -282,7 +282,7 @@ Las peticiones que sirve un static asset son **gratis e ilimitadas** en los dos 
 
 Última revisión con la documentación oficial: 23 de noviembre de 2026.
 
-**Siguiente en la serie:** detección de credenciales filtradas, cómo saber si en tu login entran contraseñas robadas.
+**Siguiente en la serie:** [detección de credenciales filtradas, cómo saber si en tu login entran contraseñas robadas](/blog/cloudflare-credenciales-filtradas-guia).
 
 ## También te puede interesar
 
