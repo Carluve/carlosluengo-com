@@ -1,0 +1,153 @@
+---
+publishDate: 2026-12-06T09:00:00Z
+draft: true
+title: 'Criptografía e IA: qué ha pasado esta semana, paso a paso'
+excerpt: 'El Gobierno de EE. UU., nueve tecnológicas, Cloudflare, OpenAI y Anthropic han movido ficha en cuatro días: modelos de IA han encontrado debilidades en parte de la criptografía que usamos y hay que adelantar la migración poscuántica. Qué se sabe y qué no, cómo funciona en dos minutos, lo que he medido en webs españolas y qué haría el lunes.'
+category: 'IA'
+tags:
+  - 'ia'
+  - 'criptografía'
+  - 'poscuántica'
+  - 'seguridad'
+  - 'cloudflare'
+lang: 'es'
+metadata:
+  title: 'Criptografía e IA: qué ha pasado esta semana'
+---
+
+import CrTimeline from '~/components/posts/cripto/CrTimeline.astro';
+import CrDosTrabajos from '~/components/posts/cripto/CrDosTrabajos.astro';
+import CrMedicion from '~/components/posts/cripto/CrMedicion.astro';
+import CrChecklist from '~/components/posts/cripto/CrChecklist.astro';
+
+Esta semana me han preguntado lo mismo en clase, en el trabajo y en casa: «¿La IA ha roto la criptografía?». La respuesta corta es **no, o al menos nadie ha dicho eso**. La respuesta larga es más interesante: modelos de IA que todavía no se han publicado han encontrado debilidades en la matemática de parte de la criptografía que protege Internet, el Gobierno de EE. UU. dice que no es una amenaza inmediata, y aun así todo el sector ha decidido correr. Lo cuento en orden, con las fuentes abiertas, y separo lo que se sabe de lo que no.
+
+Aviso de contexto: trabajo en Cloudflare, que es una de las empresas de esta historia. Por eso me ciño a lo que dicen los documentos y doy el enlace de cada cifra.
+
+## Qué ha pasado, en orden
+
+<CrTimeline />
+
+Paso a paso:
+
+1. **2 de diciembre, el Gobierno.** La Oficina del Director Nacional de Ciberseguridad (ONCD), la NSA y CISA publican una [declaración conjunta](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities). Dicen que empresas estadounidenses de IA les han comunicado descubrimientos que «impact the security of some cryptography currently in use», que su evaluación es que «do not present an immediate and widespread threat to that cryptography», y que industria y Gobierno tienen que actualizar la infraestructura digital «expeditiously». Recuerdan la Orden Ejecutiva 14412, firmada en junio para acelerar la transición poscuántica. Un detalle de lenguaje: el texto no habla de IA, sino de «Super Intelligence (SI)».
+2. **2 de diciembre, la industria.** Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle firman una [nota de dos frases](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (la misma [en la web de OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography/)): apoyan la guía del Gobierno de pasar a los algoritmos de los estándares poscuánticos del NIST y ayudarán a hacerlo en todo Internet.
+3. **3 de diciembre, Cloudflare.** Su blog anuncia que será [totalmente poscuántica en 2027](https://blog.cloudflare.com/project-quantum-leap/), no en 2029 como había dicho este año. Da dos motivos: los ordenadores cuánticos, que eran la razón original, y ahora también la investigación acelerada por IA.
+4. **5 de diciembre, OpenAI y Anthropic.** Publican una [declaración conjunta](https://www.anthropic.com/news/joint-statement-cryptography) ([versión de OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/)) que pone nombre a lo que había detrás.
+5. **5 de diciembre, el ruido.** Según [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/), Matthew Prince, CEO de Cloudflare, escribió en X que hay que asumir que puede estar afectado «anything that uses RSA or Elliptic Curve cryptography». En un mensaje que después borró, a la pregunta de si se había roto RSA-2048, respondió: «There are things worse than that». TechCrunch atribuye a esa especulación una venta generalizada de bitcoin y otras criptomonedas.
+
+### Lo que dicen OpenAI y Anthropic, punto por punto
+
+- Mientras probaban **modelos todavía no publicados**, investigadores de las dos empresas encontraron **por separado** debilidades en parte de la criptografía que protege Internet.
+- Las debilidades están **en la matemática de base y siempre han estado ahí**. No es un fallo de una implementación concreta.
+- **No afectan a los estándares poscuánticos del NIST** y **no son una amenaza inmediata** para el público.
+- **No tienen relación** con los papers recientes de Anthropic sobre criptografía de retículos (lo explico más abajo).
+- Lo comunicaron al Gobierno de EE. UU. y han coordinado con él qué se cuenta y cuándo.
+- **No publican los métodos** ni las fechas exactas, han restringido el acceso a los hallazgos y están añadiendo salvaguardas para que sus modelos no ayuden a desarrollar ataques nuevos contra la criptografía de uso común.
+- Adelantan su propia migración poscuántica: los sistemas críticos antes y el resto, en el **primer semestre de 2027**.
+
+### Lo que no se sabe
+
+No se sabe qué algoritmos concretos están afectados, ni cuánto. Nadie ha dicho que RSA esté roto, ni RSA-2048 en particular. La frase de Prince es una recomendación de prudencia («asume»), no un anuncio. Mi lectura: cuando el Gobierno, nueve tecnológicas y los dos laboratorios dicen a la vez «no es inmediato, pero acelerad», lo sensato es acelerar sin entrar en pánico.
+
+## Qué es, paso a paso
+
+La criptografía de clave pública hace **dos trabajos** distintos cada vez que abres una web con HTTPS:
+
+1. **Cifrado (intercambio de claves).** Tu navegador y el servidor acuerdan una clave secreta sin que nadie que escuche pueda deducirla. Hoy se hace con curvas elípticas (X25519).
+2. **Autenticación (certificados y firmas).** El servidor demuestra que es quien dice ser con un certificado firmado. Hoy se hace con RSA o ECDSA.
+
+RSA y las curvas elípticas se apoyan en problemas matemáticos (factorizar números grandes, el logaritmo discreto) que un ordenador cuántico suficientemente grande resolvería. Por eso los dos trabajos están en riesgo, y por eso el aviso de Prince habla de «RSA or Elliptic Curve». Lo nuevo de esta semana es que la presión ya no viene solo de los ordenadores cuánticos: también de modelos de IA que hacen matemáticas.
+
+Los dos trabajos no tienen la misma urgencia:
+
+- **El cifrado corre prisa por el «guardar hoy, descifrar mañana».** Alguien puede grabar hoy tu tráfico cifrado y descifrarlo dentro de unos años. Si el secreto tiene que durar, el riesgo empieza hoy.
+- **La autenticación solo se puede atacar en directo,** pero cambiarla es lento: hay que renovar certificados, autoridades de certificación y clientes en todo Internet. Cloudflare dice que por eso la trata ya como urgente.
+
+Las piezas de repuesto existen desde el 13 de agosto de 2024, cuando el NIST publicó tres estándares:
+
+- **[FIPS 203, ML-KEM](https://csrc.nist.gov/pubs/fips/203/final):** intercambio de claves basado en retículos (Module-LWE). Sustituye al trabajo 1.
+- **[FIPS 204, ML-DSA](https://csrc.nist.gov/pubs/fips/204/final):** firma digital basada en retículos. Sustituye al trabajo 2.
+- **[FIPS 205, SLH-DSA](https://csrc.nist.gov/pubs/fips/205/final):** firma digital basada en funciones hash (SPHINCS+). Una alternativa conservadora para el trabajo 2.
+
+En la web, el cifrado poscuántico ya funciona con un **híbrido**: **X25519MLKEM768** combina la curva elíptica de siempre con ML-KEM-768, de modo que la conexión sigue segura mientras **una de las dos** resista. El IETF lo publicó como [RFC 10024](https://datatracker.ietf.org/doc/rfc10024/) en agosto de 2026. Las firmas poscuánticas en certificados públicos todavía no están desplegadas.
+
+<CrDosTrabajos />
+
+## Los documentos primarios
+
+Esto es lo que he abierto y leído el 5 de diciembre de 2026, con un resumen de cada uno:
+
+- **[Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)** (ONCD, NSA y CISA, 2 de diciembre). La pieza oficial: hay descubrimientos que afectan a parte de la criptografía en uso, no es una amenaza inmediata y generalizada, y hay que acelerar.
+- **[Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)** (nueve empresas, 2 de diciembre). Dos frases de apoyo a la guía del Gobierno y a los estándares del NIST.
+- **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)** (Cloudflare, 3 de diciembre). El calendario: componentes internos a finales de 2026; certificados Merkle Tree en el primer trimestre de 2027; tokens JWT, TLS y SSH poscuánticos, cifrados y autenticados, en el segundo; todo el producto e infraestructura a finales de 2027, y exigencia a los proveedores críticos. Para los orígenes: la conexión de Cloudflare al origen ya admite cifrado poscuántico, y Cloudflare Tunnel lo da hoy a quien no puede actualizar su servidor.
+- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** (5 de diciembre). Lo resumido arriba.
+- **[Four papers on lattices](https://github.com/anthropics/formal-math/tree/main/lattices)** (Anthropic, repositorio formal-math). Cuatro papers sobre problemas de retículos, la base matemática de ML-KEM y ML-DSA, cuyos resultados descubrió «an internal research Claude model», con sus teoremas formalizados en Lean 4. El primero describe algoritmos cuánticos cuasipolinómicos para retículos enteros y de módulo. El propio repositorio aclara: «The results are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA». Y la declaración del 5 de diciembre dice que las debilidades nuevas **no tienen relación** con estos papers. Son dos cosas distintas: no conviene mezclarlas.
+- **[FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) y [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final)** (NIST, 13 de agosto de 2024). Los tres estándares poscuánticos.
+- **[RFC 10024](https://datatracker.ietf.org/doc/rfc10024/)** (IETF, agosto de 2026). Define X25519MLKEM768 y otros dos híbridos para TLS 1.3.
+
+## Lo que he medido
+
+El 4 de diciembre medí, dominio a dominio, qué webs españolas aceptan cifrado poscuántico. Usé OpenSSL 3.6 ofreciendo **solo** X25519MLKEM768: si la web lo acepta, negocia; si no, la conexión falla. Los porcentajes son sobre las webs que respondieron.
+
+<CrMedicion />
+
+Tres lecturas:
+
+- **El IBEX va por delante:** 73 % (199 de 273 webs). La cifra coincide con la de Cloudflare para su red, pero son medidas distintas: Cloudflare cuenta conexiones y yo cuento webs.
+- **El sector público, muy por detrás:** 33 % (175 de 532 webs del Estado y las comunidades autónomas).
+- **Lo que decide no es el organismo, sino cómo se sirve la web.** En el sector público, las webs detrás de un proveedor de red lo aceptan en un 97 % (114 de 118); las que están en servidores propios, en un 15 % (61 de 414). El cifrado poscuántico llega casi solo cuando hay un proveedor delante; en un servidor propio hay que actualizar a mano.
+
+El 5 de diciembre hice la misma prueba en casa. Los **8 servicios** que tengo detrás de Cloudflare negocian X25519MLKEM768 sin que yo haya tocado nada. El SSH de mi NAS Synology, en cambio, es clásico: OpenSSH 8.2 con intercambio `ecdh-sha2-nistp256`. Es el ejemplo perfecto de lo que no sale en ninguna estadística web: la VPN, el SSH y las conexiones entre máquinas.
+
+Y el mismo día miré el tipo de certificado de cuatro webs conocidas:
+
+| Web | Certificado |
+| --- | --- |
+| www.santander.com | RSA 2048 |
+| www.bbva.com | RSA 2048 |
+| www.lamoncloa.gob.es | RSA 4096 |
+| www.iberdrola.com | ECDSA P-256 |
+
+No es un reproche a nadie: **hoy toda la web pública se autentica con certificados clásicos**, también las webs que ya cifran en poscuántico. Es el trabajo 2 del apartado anterior, el que falta.
+
+## Cómo comprobarlo
+
+- **En el navegador:** en Chrome, abre las herramientas de desarrollo (F12), ve a la pestaña **Privacy and security** y mira la conexión del origen. Si pone **X25519MLKEM768**, la conexión es poscuántica. En la misma pestaña puedes ver el certificado: verás RSA o ECDSA.
+- **En la terminal,** con OpenSSL 3.5 o posterior:
+
+  ```sh
+  openssl s_client -connect tuweb.es:443 -groups X25519MLKEM768
+  ```
+
+  Si la web lo acepta, verás `Negotiated TLS1.3 group: X25519MLKEM768`. Si falla el handshake, la web solo habla en clásico.
+- **En [Cloudflare Radar](https://radar.cloudflare.com/post-quantum):** la evolución del tráfico poscuántico en Internet y una prueba para tu navegador.
+
+## Qué haría el lunes
+
+<CrChecklist />
+
+Si solo pudiera hacer una cosa, empezaría por el inventario. La web es lo más fácil y, en buena parte, ya está hecho; lo difícil está en lo que no se ve desde fuera.
+
+## Enlaces
+
+- [Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities), ONCD, NSA y CISA, 2 de diciembre de 2026.
+- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography), Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI y Oracle, 2 de diciembre de 2026 ([también en OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography/)).
+- [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/), blog de Cloudflare, 3 de diciembre de 2026.
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography), 5 de diciembre de 2026 ([versión de OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/)).
+- [OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/), TechCrunch, 5 de diciembre de 2026.
+- [Four papers on lattices: a Lean 4 formalization](https://github.com/anthropics/formal-math/tree/main/lattices), Anthropic, consultado el 5 de diciembre de 2026.
+- [FIPS 203 (ML-KEM)](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204 (ML-DSA)](https://csrc.nist.gov/pubs/fips/204/final) y [FIPS 205 (SLH-DSA)](https://csrc.nist.gov/pubs/fips/205/final), NIST, 13 de agosto de 2024.
+- [RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3](https://datatracker.ietf.org/doc/rfc10024/), IETF, agosto de 2026.
+- [OpenSSL 3.5 release notes](https://openssl-library.org/news/openssl-3.5-notes/), 8 de abril de 2025: añade ML-KEM, ML-DSA y SLH-DSA y ofrece X25519MLKEM768 por defecto.
+- [Post-quantum cryptography](https://developers.cloudflare.com/ssl/post-quantum-cryptography/), documentación de Cloudflare.
+- [Privacy and security panel](https://developer.chrome.com/docs/devtools/security), documentación de Chrome DevTools.
+- [Cloudflare Radar: post-quantum](https://radar.cloudflare.com/post-quantum).
+- Mediciones propias con OpenSSL: webs del IBEX 35, del Estado y de las comunidades autónomas (4 de diciembre de 2026); servicios de casa y certificados (5 de diciembre de 2026).
+
+## También te puede interesar
+
+- [Cloudflare Tunnel: publicar un servicio sin abrir puertos](/blog/cloudflare-tunnel-guia)
+- [Cloudflare Access: proteger una aplicación sin VPN](/blog/cloudflare-access-guia)
+
+_Última revisión con las fuentes oficiales: 5 de diciembre de 2026._

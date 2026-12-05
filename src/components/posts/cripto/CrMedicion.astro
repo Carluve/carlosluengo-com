@@ -1,0 +1,129 @@
+---
+/** Author's measurement: share of responding Spanish websites that accept X25519MLKEM768 (4 Dec 2026). */
+import '../bfcm/bfcm.css';
+import { measurement, MEASURED_ON } from '~/data/cripto-ia-2026';
+
+const pct = (yes: number, total: number) => Math.round((yes / total) * 100);
+const fmt = (n: number) => n.toLocaleString('es-ES');
+const groups = [...new Set(measurement.map((m) => m.group))];
+---
+
+<div class="bf not-prose cr-m">
+  <p class="bf__eyebrow">Medición propia · {MEASURED_ON}</p>
+  <p class="bf__title">¿Cuántas webs españolas aceptan ya cifrado poscuántico?</p>
+  <p class="bf__sub">Porcentaje de webs que aceptan X25519MLKEM768, sobre las que respondieron.</p>
+  {
+    groups.map((g) => (
+      <div class="cr-m__group">
+        <p class="cr-m__gname">{g}</p>
+        {measurement
+          .filter((m) => m.group === g)
+          .map((m) => {
+            const p = pct(m.yes, m.total);
+            return (
+              <div class={`cr-m__row cr-m__row--${m.key}`}>
+                <span class="cr-m__label">
+                  {m.label}
+                  <span class="cr-m__n">
+                    {fmt(m.yes)} de {fmt(m.total)}
+                  </span>
+                </span>
+                <span class="cr-m__track" role="img" aria-label={`${m.label}: ${p} %`}>
+                  <span class="cr-m__bar" style={`--w:${p}%`} />
+                </span>
+                <span class="cr-m__pct">{p} %</span>
+              </div>
+            );
+          })}
+      </div>
+    ))
+  }
+  <details class="bf__data">
+    <summary>Ver los datos</summary>
+    <table>
+      <thead>
+        <tr><th>Grupo</th><th class="num">Aceptan</th><th class="num">Respondieron</th><th class="num">%</th></tr>
+      </thead>
+      <tbody>
+        {
+          measurement.map((m) => (
+            <tr>
+              <td>{m.label}</td>
+              <td class="num">{fmt(m.yes)}</td>
+              <td class="num">{fmt(m.total)}</td>
+              <td class="num">{pct(m.yes, m.total)} %</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </details>
+  <p class="bf__source">
+    Método: OpenSSL 3.6 ofreciendo solo X25519MLKEM768, dominio a dominio, el {MEASURED_ON}. Cuenta las webs que
+    respondieron; «proveedor de red» es una CDN o un proxy inverso delante del servidor. Una foto de un día, no un
+    censo.
+  </p>
+</div>
+
+<style>
+  .cr-m__group {
+    margin-top: 1rem;
+  }
+  .cr-m__gname {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--aw-color-text-muted);
+    margin-bottom: 0.35rem;
+  }
+  .cr-m__row {
+    display: grid;
+    grid-template-columns: minmax(0, 13rem) minmax(0, 1fr) 3.2rem;
+    gap: 0.75rem;
+    align-items: center;
+    padding: 0.35rem 0;
+  }
+  @media (max-width: 560px) {
+    .cr-m__row {
+      grid-template-columns: minmax(0, 1fr) 3.2rem;
+    }
+    .cr-m__label {
+      grid-column: 1 / -1;
+    }
+  }
+  .cr-m__label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--aw-color-text-heading);
+    line-height: 1.25;
+  }
+  .cr-m__n {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--aw-color-text-muted);
+  }
+  .cr-m__track {
+    height: 1.1rem;
+    border-radius: 999px;
+    background: var(--bf-track);
+    overflow: hidden;
+  }
+  .cr-m__bar {
+    display: block;
+    height: 100%;
+    width: var(--w);
+    border-radius: 999px;
+    background: var(--bf-muse);
+  }
+  .cr-m__row--propio .cr-m__bar {
+    background: var(--bf-gemini);
+  }
+  .cr-m__pct {
+    text-align: right;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
+    color: var(--aw-color-text-heading);
+  }
+</style>
