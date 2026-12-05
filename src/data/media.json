@@ -4760,6 +4760,244 @@
     },
     "og": "blog/cloudflare-dns-dnssec-guia/portada-33850a766d-og.jpg"
   },
+  "blog/cloudflare-drop-guia/01-plantillas.png": {
+    "type": "image",
+    "hash": "c4c326c0da",
+    "width": 2240,
+    "height": 490,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/01-plantillas-c4c326c0da-480.avif"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/01-plantillas-c4c326c0da-960.avif"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/01-plantillas-c4c326c0da-1600.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/01-plantillas-c4c326c0da-480.webp"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/01-plantillas-c4c326c0da-960.webp"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/01-plantillas-c4c326c0da-1600.webp"
+        ]
+      ]
+    },
+    "og": "blog/cloudflare-drop-guia/01-plantillas-c4c326c0da-og.jpg"
+  },
+  "blog/cloudflare-drop-guia/02-movil.png": {
+    "type": "image",
+    "hash": "338aff888e",
+    "width": 780,
+    "height": 1688,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/02-movil-338aff888e-480.avif"
+        ],
+        [
+          780,
+          "blog/cloudflare-drop-guia/02-movil-338aff888e-780.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/02-movil-338aff888e-480.webp"
+        ],
+        [
+          780,
+          "blog/cloudflare-drop-guia/02-movil-338aff888e-780.webp"
+        ]
+      ]
+    },
+    "og": "blog/cloudflare-drop-guia/02-movil-338aff888e-og.jpg"
+  },
+  "blog/cloudflare-drop-guia/03-soltar.jpg": {
+    "type": "image",
+    "hash": "b16870f5ec",
+    "width": 1600,
+    "height": 1000,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/03-soltar-b16870f5ec-480.avif"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/03-soltar-b16870f5ec-960.avif"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/03-soltar-b16870f5ec-1600.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/03-soltar-b16870f5ec-480.webp"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/03-soltar-b16870f5ec-960.webp"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/03-soltar-b16870f5ec-1600.webp"
+        ]
+      ]
+    },
+    "og": "blog/cloudflare-drop-guia/03-soltar-b16870f5ec-og.jpg"
+  },
+  "blog/cloudflare-drop-guia/04-en-vivo.jpg": {
+    "type": "image",
+    "hash": "394c961f49",
+    "width": 1600,
+    "height": 1000,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/04-en-vivo-394c961f49-480.avif"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/04-en-vivo-394c961f49-960.avif"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/04-en-vivo-394c961f49-1600.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/04-en-vivo-394c961f49-480.webp"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/04-en-vivo-394c961f49-960.webp"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/04-en-vivo-394c961f49-1600.webp"
+        ]
+      ]
+    },
+    "og": "blog/cloudflare-drop-guia/04-en-vivo-394c961f49-og.jpg"
+  },
+  "blog/cloudflare-drop-guia/ep1-drop-poster.jpg": {
+    "type": "image",
+    "hash": "1e6684b395",
+    "width": 1080,
+    "height": 1920,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/ep1-drop-poster-1e6684b395-480.avif"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/ep1-drop-poster-1e6684b395-960.avif"
+        ],
+        [
+          1080,
+          "blog/cloudflare-drop-guia/ep1-drop-poster-1e6684b395-1080.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/ep1-drop-poster-1e6684b395-480.webp"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/ep1-drop-poster-1e6684b395-960.webp"
+        ],
+        [
+          1080,
+          "blog/cloudflare-drop-guia/ep1-drop-poster-1e6684b395-1080.webp"
+        ]
+      ]
+    },
+    "og": "blog/cloudflare-drop-guia/ep1-drop-poster-1e6684b395-og.jpg"
+  },
+  "blog/cloudflare-drop-guia/ep1-drop.mp4": {
+    "type": "file",
+    "hash": "7740cf735c",
+    "src": "blog/cloudflare-drop-guia/ep1-drop-7740cf735c.mp4",
+    "contentType": "video/mp4"
+  },
+  "blog/cloudflare-drop-guia/evento.zip": {
+    "type": "file",
+    "hash": "a8f0945eaf",
+    "src": "blog/cloudflare-drop-guia/evento-a8f0945eaf.zip",
+    "contentType": "application/octet-stream"
+  },
+  "blog/cloudflare-drop-guia/negocio-local.zip": {
+    "type": "file",
+    "hash": "8c6a1842c1",
+    "src": "blog/cloudflare-drop-guia/negocio-local-8c6a1842c1.zip",
+    "contentType": "application/octet-stream"
+  },
+  "blog/cloudflare-drop-guia/portada.png": {
+    "type": "image",
+    "hash": "33ddb5fb2f",
+    "width": 2880,
+    "height": 1800,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/portada-33ddb5fb2f-480.avif"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/portada-33ddb5fb2f-960.avif"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/portada-33ddb5fb2f-1600.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/cloudflare-drop-guia/portada-33ddb5fb2f-480.webp"
+        ],
+        [
+          960,
+          "blog/cloudflare-drop-guia/portada-33ddb5fb2f-960.webp"
+        ],
+        [
+          1600,
+          "blog/cloudflare-drop-guia/portada-33ddb5fb2f-1600.webp"
+        ]
+      ]
+    },
+    "og": "blog/cloudflare-drop-guia/portada-33ddb5fb2f-og.jpg"
+  },
+  "blog/cloudflare-drop-guia/profe-o-curso.zip": {
+    "type": "file",
+    "hash": "8703c7af5c",
+    "src": "blog/cloudflare-drop-guia/profe-o-curso-8703c7af5c.zip",
+    "contentType": "application/octet-stream"
+  },
   "blog/cloudflare-durable-objects-guia/00-arquitectura.png": {
     "type": "image",
     "hash": "4b95b4da6f",
