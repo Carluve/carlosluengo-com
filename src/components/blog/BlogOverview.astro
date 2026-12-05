@@ -60,7 +60,7 @@ const chipClass =
             )
           }
           {t('blog.all')}
-          <span class="tabular-nums opacity-70">{mainCount}</span>
+          <span class:list={['tabular-nums', active && 'opacity-70']}>{mainCount}</span>
         </a>
       </li>
       {
@@ -95,7 +95,8 @@ const chipClass =
                   aria-hidden="true"
                 />
               )}
-              {categoryLabel(slug, title, lang)} <span class="tabular-nums opacity-70">{count}</span>
+              {categoryLabel(slug, title, lang)}{' '}
+              <span class:list={['tabular-nums', active !== slug && 'opacity-70']}>{count}</span>
             </a>
           </li>
         ))

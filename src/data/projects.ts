@@ -146,7 +146,7 @@ export const projects: Project[] = [
     year: 2025,
     tags: ['TypeScript', 'Juegos'],
     image: 'media:blog/catalogo-de-demos/space-shooter.png',
-    demo: 'https://space-shooter.carluve.workers.dev',
+    demo: 'https://space.carluve.dev',
     repo: 'https://github.com/Carluve/spaceShooter_ts',
     basedOn: { name: 'tasdikrahman/spaceShooter', url: 'https://github.com/tasdikrahman/spaceShooter' },
   },

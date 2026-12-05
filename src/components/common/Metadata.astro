@@ -9,6 +9,7 @@ import type { MetaData, MetaDataOpenGraph } from '~/types';
 import { getCanonical } from '~/utils/permalinks';
 
 import { adaptOpenGraphImages } from '~/utils/images';
+import { getLang } from '~/i18n/utils';
 
 export interface Props extends MetaData {
   dontUseTitleTemplate?: boolean;
@@ -33,6 +34,9 @@ const mergedOg: MetaDataOpenGraph = merge(
     type: 'website',
   },
   METADATA?.openGraph,
+  // og:locale follows the page (a post keeps its own language), in the
+  // language_TERRITORY form Open Graph expects.
+  { locale: getLang(Astro) === 'en' ? 'en_GB' : 'es_ES' },
   { url: canonical, ...openGraph }
 );
 

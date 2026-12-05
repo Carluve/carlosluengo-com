@@ -717,5 +717,8 @@
 /tag/docker/ /tag/infraestructura 301
 /tag/information-literacy /blog 301
 /tag/information-literacy/ /blog 301
+# AI crawlers request /blog/null (Cloudflare AI Crawl Control, nov 2026); the site never links it.
+/blog/null /blog 301
+/blog/null/ /blog 301
 # Hugo-era tag URLs: /tags/<tag>/ is now /tag/<tag>.
 /tags/* /tag/:splat 301

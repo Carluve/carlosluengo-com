@@ -25,8 +25,11 @@ export const responsiveTablesRehypePlugin: RehypePlugin = () => {
         tree.children[i] = {
           type: 'element',
           tagName: 'div',
+          // tabindex: a wide table scrolls sideways, and keyboard users need to
+          // be able to focus the box to scroll it (WCAG 2.1.1).
           properties: {
             style: 'overflow:auto',
+            tabIndex: 0,
           },
           children: [child],
         };

@@ -101,7 +101,7 @@ const citation = (p: Publication) =>
               class="pub-chip inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3.5 py-1.5 text-sm text-heading transition hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               {f.label}
-              <span class="rounded-full bg-primary/10 px-1.5 text-xs text-primary">{f.n}</span>
+              <span class="rounded-full bg-primary/10 px-1.5 text-xs text-link">{f.n}</span>
             </button>
           ))
         }
@@ -130,7 +130,7 @@ const citation = (p: Publication) =>
                       data-thesis={p.thesis ? 'true' : 'false'}
                     >
                       <div class="flex flex-wrap items-center gap-2 text-xs font-medium uppercase tracking-wider">
-                        <span class="rounded bg-primary/10 px-2 py-0.5 text-primary">{kindLabel[p.kind]}</span>
+                        <span class="rounded bg-primary/10 px-2 py-0.5 text-link">{kindLabel[p.kind]}</span>
                         {p.thesis && (
                           <span class="rounded bg-emerald-500/10 px-2 py-0.5 text-emerald-700 dark:text-emerald-400">
                             {t('Tesis doctoral', 'PhD thesis')}
