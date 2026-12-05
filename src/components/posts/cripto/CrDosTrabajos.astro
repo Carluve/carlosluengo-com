@@ -1,0 +1,156 @@
+---
+/** The two jobs of public-key cryptography in a TLS connection, and where each stands today. */
+import '../bfcm/bfcm.css';
+
+const jobs = [
+  {
+    ok: true,
+    name: 'Cifrado',
+    question: '¿Puede alguien leer lo que nos decimos?',
+    how: 'Intercambio de claves al abrir la conexión',
+    before: 'X25519 (curva elíptica)',
+    now: 'X25519MLKEM768: híbrido de X25519 y ML-KEM (FIPS 203)',
+    state: 'Ya desplegado',
+    detail:
+      'Funciona si navegador y servidor lo admiten a la vez. En Cloudflare, el 73 % de las conexiones humanas ya lo usan.',
+  },
+  {
+    ok: false,
+    name: 'Autenticación',
+    question: '¿Hablo de verdad con mi banco?',
+    how: 'Certificado y firma del servidor',
+    before: 'RSA o ECDSA',
+    now: 'ML-DSA (FIPS 204) o SLH-DSA (FIPS 205), y certificados Merkle Tree',
+    state: 'Pendiente en la web pública',
+    detail:
+      'Los certificados que ve tu navegador siguen siendo RSA o ECDSA, también en las webs con cifrado poscuántico. Cloudflare prevé emitir los primeros certificados Merkle Tree a principios de 2027.',
+  },
+];
+---
+
+<div class="bf not-prose cr-jobs">
+  <p class="bf__eyebrow">Una conexión HTTPS, dos trabajos</p>
+  <p class="bf__title">El cifrado ya es poscuántico; la autenticación todavía no</p>
+  <div class="cr-jobs__grid">
+    {
+      jobs.map((j) => (
+        <div class={`cr-jobs__card ${j.ok ? 'is-ok' : 'is-ko'}`}>
+          <div class="cr-jobs__head">
+            <span class="cr-jobs__mark" aria-hidden="true">
+              {j.ok ? '✓' : '✗'}
+            </span>
+            <span>
+              <span class="cr-jobs__name">{j.name}</span>
+              <span class="cr-jobs__q">{j.question}</span>
+            </span>
+          </div>
+          <dl class="cr-jobs__dl">
+            <dt>Cómo</dt>
+            <dd>{j.how}</dd>
+            <dt>Clásico</dt>
+            <dd>{j.before}</dd>
+            <dt>Poscuántico</dt>
+            <dd>{j.now}</dd>
+          </dl>
+          <p class="cr-jobs__state">{j.state}</p>
+          <p class="cr-jobs__detail">{j.detail}</p>
+        </div>
+      ))
+    }
+  </div>
+  <p class="bf__source">
+    Fuentes: <a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener"
+      >blog de Cloudflare, 3 de diciembre de 2026</a
+    >; <a href="https://csrc.nist.gov/pubs/fips/203/final" target="_blank" rel="noopener">NIST FIPS 203</a>, <a
+      href="https://csrc.nist.gov/pubs/fips/204/final"
+      target="_blank"
+      rel="noopener">204</a
+    > y <a href="https://csrc.nist.gov/pubs/fips/205/final" target="_blank" rel="noopener">205</a>; <a
+      href="https://datatracker.ietf.org/doc/rfc10024/"
+      target="_blank"
+      rel="noopener">RFC 10024</a
+    >. Consultadas el 5 de diciembre de 2026.
+  </p>
+</div>
+
+<style>
+  .cr-jobs__grid {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+  @media (min-width: 640px) {
+    .cr-jobs__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .cr-jobs__card {
+    border-radius: 0.8rem;
+    background: var(--bf-track);
+    padding: 0.9rem 0.95rem 0.85rem;
+    border-top: 4px solid var(--cr-c);
+  }
+  .is-ok {
+    --cr-c: #00a36c;
+  }
+  .is-ko {
+    --cr-c: #e5484d;
+  }
+  .cr-jobs__head {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0.55rem;
+    align-items: center;
+  }
+  .cr-jobs__mark {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    background: var(--cr-c);
+    color: #fff;
+    font-weight: 800;
+  }
+  .cr-jobs__name {
+    display: block;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--aw-color-text-heading);
+  }
+  .cr-jobs__q {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--aw-color-text-muted);
+  }
+  .cr-jobs__dl {
+    margin-top: 0.75rem;
+    display: grid;
+    grid-template-columns: 5.6rem minmax(0, 1fr);
+    gap: 0.3rem 0.5rem;
+    font-size: 0.84rem;
+  }
+  .cr-jobs__dl dt {
+    font-weight: 600;
+    color: var(--aw-color-text-muted);
+  }
+  .cr-jobs__dl dd {
+    color: var(--aw-color-text-heading);
+  }
+  .cr-jobs__state {
+    margin-top: 0.7rem;
+    display: inline-block;
+    border-radius: 999px;
+    padding: 0.15rem 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #fff;
+    background: var(--cr-c);
+  }
+  .cr-jobs__detail {
+    margin-top: 0.45rem;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    color: var(--aw-color-text-muted);
+  }
+</style>

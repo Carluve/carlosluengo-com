@@ -1,0 +1,177 @@
+---
+/** Monday checklist for the post-quantum migration; progress is remembered in this browser only. */
+import '../bfcm/bfcm.css';
+
+const items = [
+  {
+    title: 'Haz inventario más allá de la web',
+    text: 'Dónde usas RSA o curvas elípticas: VPN, SSH, conexiones entre sistemas y con proveedores, firma de código y de documentos, certificados internos. La web suele ser lo más fácil.',
+  },
+  {
+    title: 'Pregunta a tus proveedores críticos por su fecha',
+    text: 'Una fecha concreta para ML-KEM en el cifrado y para firmas poscuánticas. «Está en la hoja de ruta» no es una fecha.',
+  },
+  {
+    title: 'Prioriza lo que debe seguir siendo secreto después de 2035',
+    text: 'Historias clínicas, datos fiscales, propiedad intelectual, comunicaciones de gobierno. Es lo que más expone el «guardar hoy, descifrar mañana».',
+  },
+  {
+    title: 'Pon el cifrado poscuántico delante donde puedas',
+    text: 'Un proveedor de red o un túnel (por ejemplo, Cloudflare Tunnel) cifra con ML-KEM sin tocar el servidor de origen, mientras lo actualizas.',
+  },
+  {
+    title: 'Actualiza las bibliotecas',
+    text: 'OpenSSL 3.5 o posterior ya ofrece X25519MLKEM768 por defecto. Un servidor con una versión antigua se queda en clásico aunque nadie lo decida.',
+  },
+  {
+    title: 'Prepara el cambio de certificados',
+    text: 'Es la parte lenta: cadenas, dispositivos y clientes que no se pueden actualizar. Localiza ya qué no podrá aceptar un certificado nuevo.',
+  },
+];
+---
+
+<cr-checklist class="bf not-prose block">
+  <p class="bf__eyebrow">Para el lunes · lista de comprobación</p>
+  <p class="bf__title">Seis pasos para empezar la migración poscuántica</p>
+  <div class="bf-ck__progress" aria-hidden="true"><span class="bf-ck__fill"></span></div>
+  <p class="bf__sub"><span data-done>0</span> de {items.length} hechos</p>
+  <ol class="bf-ck__list">
+    {
+      items.map((it, i) => (
+        <li>
+          <label class="bf-ck__item">
+            <input type="checkbox" data-i={i} />
+            <span class="bf-ck__box" aria-hidden="true">
+              ✓
+            </span>
+            <span>
+              <span class="bf-ck__title">
+                {i + 1}. {it.title}
+              </span>
+              <span class="bf-ck__text">{it.text}</span>
+            </span>
+          </label>
+        </li>
+      ))
+    }
+  </ol>
+  <p class="bf__source">
+    Basada en el calendario del <a
+      href="https://blog.cloudflare.com/project-quantum-leap/"
+      target="_blank"
+      rel="noopener">blog de Cloudflare</a
+    > y en las <a href="https://openssl-library.org/news/openssl-3.5-notes/" target="_blank" rel="noopener"
+      >notas de OpenSSL 3.5</a
+    >. Tus marcas se guardan solo en este navegador.
+  </p>
+</cr-checklist>
+
+<style>
+  .bf-ck__progress {
+    margin-top: 0.9rem;
+    height: 0.5rem;
+    border-radius: 999px;
+    background: var(--bf-track);
+    overflow: hidden;
+  }
+  .bf-ck__fill {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: var(--bf-muse);
+    border-radius: 999px;
+    transition: width 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .bf-ck__list {
+    margin-top: 0.75rem;
+    display: grid;
+    gap: 0.4rem;
+  }
+  .bf-ck__item {
+    display: grid;
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+    gap: 0.6rem;
+    border-radius: 0.7rem;
+    padding: 0.6rem 0.6rem;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+  .bf-ck__item:hover {
+    background: var(--bf-track);
+  }
+  .bf-ck__item input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .bf-ck__box {
+    width: 1.35rem;
+    height: 1.35rem;
+    border-radius: 0.4rem;
+    border: 2px solid var(--bf-muted-bar);
+    display: grid;
+    place-items: center;
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: transparent;
+    transition: all 0.15s;
+    margin-top: 0.05rem;
+  }
+  .bf-ck__item input:checked + .bf-ck__box {
+    background: var(--bf-muse);
+    border-color: var(--bf-muse);
+    color: #fff;
+  }
+  .bf-ck__item input:focus-visible + .bf-ck__box {
+    outline: 2px solid var(--aw-color-primary);
+    outline-offset: 2px;
+  }
+  .bf-ck__title {
+    display: block;
+    font-weight: 650;
+    color: var(--aw-color-text-heading);
+    font-size: 0.95rem;
+  }
+  .bf-ck__text {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.85rem;
+    color: var(--aw-color-text-muted);
+    line-height: 1.45;
+  }
+  .bf-ck__item:has(input:checked) .bf-ck__title {
+    text-decoration: line-through;
+    text-decoration-color: var(--bf-muse);
+  }
+</style>
+
+<script>
+  class CrChecklist extends HTMLElement {
+    connectedCallback() {
+      const KEY = 'cripto2026-checklist';
+      const boxes = [...this.querySelectorAll<HTMLInputElement>('input[type=checkbox]')];
+      const fill = this.querySelector<HTMLElement>('.bf-ck__fill')!;
+      const done = this.querySelector<HTMLElement>('[data-done]')!;
+      let saved: number[] = [];
+      try {
+        saved = JSON.parse(localStorage.getItem(KEY) || '[]');
+      } catch {
+        saved = [];
+      }
+      boxes.forEach((b) => (b.checked = saved.includes(Number(b.dataset.i))));
+      const update = () => {
+        const on = boxes.filter((b) => b.checked);
+        done.textContent = String(on.length);
+        fill.style.width = `${(on.length / boxes.length) * 100}%`;
+        try {
+          localStorage.setItem(KEY, JSON.stringify(on.map((b) => Number(b.dataset.i))));
+        } catch {
+          /* storage unavailable: progress just isn't remembered */
+        }
+      };
+      boxes.forEach((b) => b.addEventListener('change', update));
+      update();
+    }
+  }
+  if (!customElements.get('cr-checklist')) customElements.define('cr-checklist', CrChecklist);
+</script>
