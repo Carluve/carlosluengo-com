@@ -14,7 +14,8 @@ import {
   isBlogCategoryRouteEnabled,
   fetchPosts,
 } from '~/utils/blog';
-import { findImage } from '~/utils/images';
+import { adaptOpenGraphImages, findImage } from '~/utils/images';
+import { METADATA } from 'astrowind:config';
 import { isMediaRef, resolveMediaUrl } from '~/utils/media';
 import { PERSON_ID, WEBSITE_ID } from '~/data/identity';
 import { parteDeSlug } from '~/data/series';
@@ -74,6 +75,12 @@ const metadata = merge(
 ) as MetaData;
 
 const imageUrl = isMediaRef(image) ? resolveMediaUrl(image) : typeof image === 'string' ? image : image?.src;
+// Posts without a cover share the site's default social card, so BlogPosting
+// always carries an image (Google recommends one for article results).
+const fallbackImageUrl = imageUrl
+  ? undefined
+  : (await adaptOpenGraphImages({ images: METADATA?.openGraph?.images ?? [] }, Astro.site)).images?.[0]?.url ||
+    undefined;
 
 const serieInfo = parteDeSlug(post.slug);
 
@@ -104,7 +111,11 @@ const articleSchema = {
       ]
     : { '@id': WEBSITE_ID },
   ...(serieInfo ? { position: serieInfo.parte.part } : {}),
-  ...(imageUrl ? { image: imageUrl.startsWith('http') ? imageUrl : new URL(imageUrl, Astro.site).toString() } : {}),
+  ...(imageUrl
+    ? { image: imageUrl.startsWith('http') ? imageUrl : new URL(imageUrl, Astro.site).toString() }
+    : fallbackImageUrl
+      ? { image: fallbackImageUrl }
+      : {}),
   ...(post.category ? { articleSection: post.category.title } : {}),
   ...(post.tags?.length ? { keywords: post.tags.map((tag) => tag.title).join(', ') } : {}),
   mainEntityOfPage: String(url),

@@ -145,7 +145,8 @@ const jobs = [
     font-size: 0.75rem;
     font-weight: 700;
     color: #fff;
-    background: var(--cr-c);
+    /* Darker than the card accent so the white label passes WCAG AA (4.5:1). */
+    background: color-mix(in srgb, var(--cr-c) 72%, #000);
   }
   .cr-jobs__detail {
     margin-top: 0.45rem;

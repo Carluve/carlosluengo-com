@@ -35,8 +35,9 @@ export const GET = async () => {
     trailingSlash: SITE.trailingSlash,
     xmlns: { atom: 'http://www.w3.org/2005/Atom' },
     customData: [
-      // Every post is written in English, whatever the interface language.
-      '<language>en</language>',
+      // The blog is Spanish by default; each post that is written in English is
+      // marked as such on its own page (lang, inLanguage).
+      '<language>es</language>',
       `<lastBuildDate>${new Date().toUTCString()}</lastBuildDate>`,
       `<atom:link href="${new URL(getPermalink('rss.xml', 'asset'), import.meta.env.SITE)}" rel="self" type="application/rss+xml" />`,
     ].join(''),
