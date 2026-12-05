@@ -51,8 +51,8 @@ export const career: CareerEntry[] = [
     current: true,
     url: 'https://www.uah.es',
     role: {
-      es: 'Doctorando en Inteligencia Artificial y Management.',
-      en: 'PhD candidate in Artificial Intelligence and Management.',
+      es: 'Doctorando en IA y productividad.',
+      en: 'PhD researcher in AI & productivity.',
     },
   },
   {

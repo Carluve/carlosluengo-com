@@ -11,7 +11,7 @@ metadata:
   title:
     default: Carlos Luengo
     template: '%s — Carlos Luengo'
-  description: 'Sr. Enterprise Account Executive en Cloudflare (empresas digitales nativas, startups e ISVs). Doctorando en Inteligencia Artificial y Management en la Universidad de Alcalá. Docente de posgrado.'
+  description: 'Sr. Enterprise Account Executive en Cloudflare (empresas digitales nativas, startups e ISVs). Doctorando en IA y productividad en la Universidad de Alcalá. Docente de posgrado.'
   robots:
     index: true
     follow: true

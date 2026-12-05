@@ -34,8 +34,8 @@ export const person = {
     'Medical education and LLMs',
   ],
   summary: {
-    es: 'Carlos Luengo Vera es doctorando en Inteligencia Artificial y Management en la Universidad de Alcalá, profesor en programas de posgrado y ejecutivos, y Sr. Enterprise Account Executive en Cloudflare, donde acompaña a empresas digitales nativas, startups e ISVs. Su investigación estudia el impacto económico y organizativo de los modelos de lenguaje. Antes trabajó en Microsoft, Insight, Telefónica, Lenovo y Amazon Web Services.',
-    en: 'Carlos Luengo Vera is a PhD candidate in Artificial Intelligence and Management at Universidad de Alcalá, a lecturer in postgraduate and executive programmes, and a Sr. Enterprise Account Executive at Cloudflare, working with digital natives, startups and ISVs. His research studies the economic and organisational impact of large language models. He previously worked at Microsoft, Insight, Telefónica, Lenovo and Amazon Web Services.',
+    es: 'Carlos Luengo Vera es doctorando en IA y productividad en la Universidad de Alcalá, profesor en programas de posgrado y ejecutivos, y Sr. Enterprise Account Executive en Cloudflare, donde acompaña a empresas digitales nativas, startups e ISVs. Su investigación estudia el impacto económico y organizativo de los modelos de lenguaje. Antes trabajó en Microsoft, Insight, Telefónica, Lenovo y Amazon Web Services.',
+    en: 'Carlos Luengo Vera is a PhD researcher in AI & productivity at Universidad de Alcalá, a lecturer in postgraduate and executive programmes, and a Sr. Enterprise Account Executive at Cloudflare, working with digital natives, startups and ISVs. His research studies the economic and organisational impact of large language models. He previously worked at Microsoft, Insight, Telefónica, Lenovo and Amazon Web Services.',
   } satisfies Record<Lang, string>,
 };
 
