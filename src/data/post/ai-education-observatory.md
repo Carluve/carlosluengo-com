@@ -42,14 +42,6 @@ Here's how Manus has been a game-changer:
 
 ---
 
-### A Personal Quest: Looking Towards Shanghai
-
-As a doctoral candidate at the University of Alcalá, I am especially eager to take this observatory further. As I delve deeper into China's contributions, my academic curiosity is increasingly drawn to **Shanghai**.
-
-The city is a beacon of innovation, and I am particularly eager to understand its **Higher Education Development (HED)** strategies and how AI is being integrated at a foundational level. My hope is to visit Shanghai, engage with academics, and gain first-hand insights into their pioneering approaches. This is not just research; it’s an opportunity to connect two worlds—European and Chinese—and bring back insights that benefit a global academic community.
-
----
-
 ### Final Thoughts
 
 Creating a global observatory of educational AI tools is more than just a research project; it is a mission to understand how technology is reshaping learning across borders. With the support of Manus, I have been able to accelerate this work and focus on what truly matters: comparing, analysing, and connecting global practices.
