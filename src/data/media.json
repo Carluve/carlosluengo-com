@@ -908,6 +908,43 @@
     },
     "og": "blog/bbva-chatgpt-enterprise-journey/202505_whychatgpt-c0265bc408-og.jpg"
   },
+  "blog/black-friday-2026-agentes-ia/portada-v2.png": {
+    "type": "image",
+    "hash": "48641ad21c",
+    "width": 2880,
+    "height": 1800,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/black-friday-2026-agentes-ia/portada-v2-48641ad21c-480.avif"
+        ],
+        [
+          960,
+          "blog/black-friday-2026-agentes-ia/portada-v2-48641ad21c-960.avif"
+        ],
+        [
+          1600,
+          "blog/black-friday-2026-agentes-ia/portada-v2-48641ad21c-1600.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/black-friday-2026-agentes-ia/portada-v2-48641ad21c-480.webp"
+        ],
+        [
+          960,
+          "blog/black-friday-2026-agentes-ia/portada-v2-48641ad21c-960.webp"
+        ],
+        [
+          1600,
+          "blog/black-friday-2026-agentes-ia/portada-v2-48641ad21c-1600.webp"
+        ]
+      ]
+    },
+    "og": "blog/black-friday-2026-agentes-ia/portada-v2-48641ad21c-og.jpg"
+  },
   "blog/black-friday-2026-agentes-ia/portada.png": {
     "type": "image",
     "hash": "8feb5020e7",
@@ -8967,6 +9004,43 @@
       ]
     },
     "og": "blog/copias-synology-en-cloudflare-r2/cloudflare-r2-bucket-settings-f8af903f5b-og.jpg"
+  },
+  "blog/criptografia-e-ia-semana-poscuantica/portada.png": {
+    "type": "image",
+    "hash": "637392a897",
+    "width": 2880,
+    "height": 1800,
+    "sources": {
+      "avif": [
+        [
+          480,
+          "blog/criptografia-e-ia-semana-poscuantica/portada-637392a897-480.avif"
+        ],
+        [
+          960,
+          "blog/criptografia-e-ia-semana-poscuantica/portada-637392a897-960.avif"
+        ],
+        [
+          1600,
+          "blog/criptografia-e-ia-semana-poscuantica/portada-637392a897-1600.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "blog/criptografia-e-ia-semana-poscuantica/portada-637392a897-480.webp"
+        ],
+        [
+          960,
+          "blog/criptografia-e-ia-semana-poscuantica/portada-637392a897-960.webp"
+        ],
+        [
+          1600,
+          "blog/criptografia-e-ia-semana-poscuantica/portada-637392a897-1600.webp"
+        ]
+      ]
+    },
+    "og": "blog/criptografia-e-ia-semana-poscuantica/portada-637392a897-og.jpg"
   },
   "blog/cursor-free-tier/2025_05_15_cursor.png": {
     "type": "image",
